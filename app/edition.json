@@ -1,296 +1,5 @@
 {
   "films": {
-    "allofsudden": {
-      "title": "All of a Sudden / Soudain",
-      "year": "2026",
-      "region": "France / Japan / Germany / Belgium",
-      "director": "Ryūsuke Hamaguchi",
-      "type": "Humanist drama",
-      "venue": "Film at Lincoln Center",
-      "when": "Wed Nov 18 · 6:15 PM; Thu Nov 19 · 7:00 PM",
-      "format": "DCP · 196 min",
-      "event": "Q&A with Ryūsuke Hamaguchi after both screenings; tickets on sale",
-      "tags": [
-        "#1 TOP PICK",
-        "SPECIAL FOCUS",
-        "DIRECTOR Q&A",
-        "CANNES 2026 · COMPETITION"
-      ],
-      "text": "You already saw this at NYFF and were deeply moved, so the reason to return is specific: Hamaguchi is present at both screenings, and the film’s ideas about care, embodiment and artistic practice reward discussion. Wednesday avoids the direct Thursday conflict with MoMA’s 6 PM Hamaguchi event; choose one FLC Q&A and release any duplicate regular seat only after the upgrade is secure.",
-      "href": "https://www.filmlinc.org/films/all-of-a-sudden/",
-      "image": "/chrisfilmguide/images/week15/allofsudden.webp"
-    },
-    "lost": {
-      "title": "Lost Highway",
-      "year": "1997",
-      "region": "United States / France",
-      "director": "David Lynch",
-      "type": "Psychogenic noir",
-      "venue": "Metrograph",
-      "when": "Sat Nov 14 · 10:35 PM",
-      "format": "4K DCP · 134 min",
-      "event": "One listed screening this week; tickets on sale",
-      "tags": [
-        "#2 TOP PICK",
-        "SPECIAL FOCUS",
-        "DAVID LYNCH",
-        "ONE SHOW"
-      ],
-      "text": "Lynch turns identity, jealousy and surveillance into a Möbius strip whose ruptures only grow more physical in a theater. This late one-off is the week’s scarcest direct-focus repertory screening.",
-      "href": "https://metrograph.com/film/?vista_film_id=9999001208",
-      "image": "/chrisfilmguide/images/week15/lost.webp"
-    },
-    "anna": {
-      "title": "Les rendez-vous d’Anna",
-      "year": "1978",
-      "region": "Belgium / France / West Germany",
-      "director": "Chantal Akerman",
-      "type": "Modernist road film",
-      "venue": "Metrograph",
-      "when": "Sat Nov 14 · 12:20 PM",
-      "format": "4K DCP · 127 min",
-      "event": "One listed screening; tickets on sale",
-      "tags": [
-        "#3 TOP PICK",
-        "4K",
-        "EXILE / TRANSIT",
-        "ONE SHOW"
-      ],
-      "text": "Akerman follows a filmmaker through stations, hotel rooms and encounters that never quite become home. Its long takes, historical afterimages and exhausted European transit make it the clearest bridge from what you loved in Ulysses’ Gaze, without simply repeating that film’s scale.",
-      "href": "https://metrograph.com/film/?vista_film_id=9999004850",
-      "image": "/chrisfilmguide/images/week15/anna.webp"
-    },
-    "mouse": {
-      "title": "Mouse",
-      "year": "2026",
-      "region": "United States",
-      "director": "Kelly O’Sullivan & Alex Thompson",
-      "type": "Coming-of-age drama",
-      "venue": "IFC Center",
-      "when": "Nov 13–19 · daily; Fri 10:50 AM, 3:55 & 6:40 PM; see daily listing",
-      "format": "DCP · 120 min",
-      "event": "MUBI GO confirmed Nov 13–19; verify eligible session in app",
-      "tags": [
-        "MUBI GO",
-        "LIVE FRIDAY OFFER",
-        "NEW RELEASE"
-      ],
-      "text": "A shy Arkansas teenager’s grief entangles her with her late friend’s mother in a film that treats mourning as a messy redefinition of identity. The live Friday MUBI metadata names it as the Film of the Week; the many IFC sessions make the ticket easy to use, though this is less rare than the Hamaguchi and Lynch events.",
-      "href": "https://www.ifccenter.com/films/mouse/",
-      "image": "/chrisfilmguide/images/week15/mouse.webp"
-    },
-    "naza": {
-      "title": "NAZA",
-      "year": "2026",
-      "region": "Israel / Palestine / United Kingdom",
-      "director": "Yuval Abraham & Rachel Szor",
-      "type": "Investigative documentary",
-      "venue": "Village East by Angelika",
-      "when": "Sun Nov 15 · 8:50 PM",
-      "format": "DCP · 77 min",
-      "event": "Official listing marked sold out; DOC NYC rush line only",
-      "tags": [
-        "DOC NYC",
-        "DOCUMENTARY ETHICS",
-        "MIDDLE EAST",
-        "SOLD OUT / RUSH"
-      ],
-      "text": "Anonymous Israeli soldiers reflect on civilian deaths in Gaza, shifting the argument from policy toward personal responsibility and the language used to distance violence. Its ethical pressure and interview construction closely match your interest in nonfiction authorship, but the festival page now marks Sunday sold out: use only DOC NYC’s official day-of rush line.",
-      "href": "https://www.docnyc.net/film/naza/",
-      "image": "/chrisfilmguide/images/week15/naza.webp"
-    },
-    "lantern": {
-      "title": "Raise the Red Lantern / 大红灯笼高高挂",
-      "year": "1991",
-      "region": "China / Hong Kong",
-      "director": "Zhang Yimou",
-      "type": "Period drama",
-      "venue": "Film Forum",
-      "when": "Nov 13–19 · daily; Fri/Sat 12:20, 3:00, 5:40 & 8:20 PM",
-      "format": "4K restoration · 125 min",
-      "event": "Final week of 35th-anniversary restoration",
-      "tags": [
-        "ASIAN CANON",
-        "4K RESTORATION",
-        "GONG LI"
-      ],
-      "text": "Zhang makes architecture, ritual and color function as a closed political system, with Gong Li at its emotional center. The new restoration remains essential even in its second week, and the dense schedule makes it the flexible anchor around scarcer events.",
-      "href": "https://filmforum.org/film/raise-the-red-lantern",
-      "image": "/chrisfilmguide/images/week15/lantern.webp"
-    },
-    "possible": {
-      "title": "Possible Love / 가능한 사랑",
-      "year": "2026",
-      "region": "South Korea",
-      "director": "Lee Chang-dong",
-      "type": "Drama",
-      "venue": "IFC Center",
-      "when": "Nov 13–19 · 1:20 PM daily",
-      "format": "DCP · 164 min",
-      "event": "Regular run; save the rewatch for Nov 24 35mm + Heartbeat if possible",
-      "tags": [
-        "SPECIAL FOCUS",
-        "LEE CHANG-DONG",
-        "VENICE 2026 · COMPETITION",
-        "SILVER LION"
-      ],
-      "text": "Lee’s collision of class, desire and documentary authorship remains a direct focus, but you already saw it at NYFF. The scarce version is the Nov. 24 Paris pairing on 35mm with Heartbeat; use IFC only if that event remains inaccessible.",
-      "href": "https://www.ifccenter.com/films/possible-love/",
-      "image": "/chrisfilmguide/images/week15/possible.webp"
-    },
-    "devils": {
-      "title": "The Devils",
-      "year": "1971",
-      "region": "United Kingdom",
-      "director": "Ken Russell",
-      "type": "Historical transgression",
-      "venue": "IFC Center / Nitehawk Prospect Park",
-      "when": "Nov 13–19 · IFC daily 11:00 AM, 4:35, 7:25 & 9:15 PM; Sat Nitehawk 11:00 AM",
-      "format": "New 4K restoration · 111 min",
-      "event": "Restored theatrical version; tickets on sale",
-      "tags": [
-        "4K RESTORATION",
-        "TRANSGRESSIVE CANON",
-        "CULT"
-      ],
-      "text": "Russell’s attack on religious theater, sexual repression and state spectacle remains one of British cinema’s great acts of provocation. The uncensored restoration justifies a return to the big screen, while multiple venues remove urgency.",
-      "href": "https://www.ifccenter.com/films/the-devils/",
-      "image": "/chrisfilmguide/images/week15/devils.webp"
-    },
-    "fatherland": {
-      "title": "Fatherland",
-      "year": "2026",
-      "region": "Poland / Germany / France",
-      "director": "Paweł Pawlikowski",
-      "type": "Historical drama",
-      "venue": "FLC / Film Forum / BAM",
-      "when": "Nov 13–19 · multiple daily sessions",
-      "format": "DCP · 82 min",
-      "event": "Wide arthouse run; tickets on sale",
-      "tags": [
-        "NEW RELEASE",
-        "NYFF64",
-        "HISTORICAL MEMORY"
-      ],
-      "text": "Pawlikowski follows Thomas and Erika Mann across the ruins of divided Germany, turning exile and ideological fracture into a compressed moral journey. The theme is highly compatible with your recent response to Ulysses’ Gaze, though its wide availability makes it less urgent than Akerman’s single show.",
-      "href": "https://www.filmlinc.org/films/fatherland/",
-      "image": "/chrisfilmguide/images/week15/father.webp"
-    },
-    "bitter": {
-      "title": "Bitter Christmas",
-      "year": "2026",
-      "region": "Spain",
-      "director": "Pedro Almodóvar",
-      "type": "Metafictional drama",
-      "venue": "Film at Lincoln Center",
-      "when": "Nov 13–19 · 1:15, 3:45, 6:15 & 8:45 PM daily",
-      "format": "DCP · 111 min",
-      "event": "Regular run; tickets on sale",
-      "tags": [
-        "NEW RELEASE",
-        "FICTION / REALITY",
-        "ALMODÓVAR"
-      ],
-      "text": "An actress writes from the lives around her inside a film that is itself attributed to an Almodóvar-like maker. That recursion around authorship, invention and responsibility makes it a strong thematic match, though its daily run allows you to prioritize the one-offs first.",
-      "href": "https://www.filmlinc.org/films/bitter-christmas/",
-      "image": "/chrisfilmguide/images/week15/bitter.webp"
-    },
-    "pervert": {
-      "title": "The Pervert’s Guide to Utopias",
-      "year": "2026",
-      "region": "United Kingdom / Slovenia",
-      "director": "Sophie Fiennes",
-      "type": "Essay documentary",
-      "venue": "IFC Center",
-      "when": "Sat Nov 14 · 9:00 PM; Mon Nov 16 · 9:15 PM",
-      "format": "DCP · 133 min",
-      "event": "DOC NYC U.S. premiere; tickets on sale",
-      "tags": [
-        "DOC NYC",
-        "U.S. PREMIERE",
-        "FILMS ON FILM"
-      ],
-      "text": "Fiennes and Slavoj Žižek use popular cinema to test the fantasies hidden inside political ideals. It is cinephile nonfiction in the most literal sense: argumentative, performative and aware that interpretation itself is a staging.",
-      "href": "https://www.docnyc.net/film/the-perverts-guide-to-utopias/",
-      "image": "/chrisfilmguide/images/week15/pervert.webp"
-    },
-    "harlem": {
-      "title": "Once Upon a Time in Harlem",
-      "year": "2026",
-      "region": "United States",
-      "director": "David Greaves",
-      "type": "Archival documentary",
-      "venue": "Film Forum / Village East",
-      "when": "Nov 13–19 · Film Forum daily; Fri Village East 12:30 PM",
-      "format": "DCP · 100 min",
-      "event": "Fri DOC NYC screening followed by Q&A with David Greaves, Liani Greaves and Anne de Mare",
-      "tags": [
-        "DOC NYC",
-        "ARCHIVAL",
-        "FILM HISTORY",
-        "Q&A"
-      ],
-      "text": "William Greaves’s 1972 gathering of Harlem Renaissance figures was completed decades later by his son, making preservation itself part of the film’s history. Friday’s festival screening adds the director and producers; the Film Forum run is the flexible fallback.",
-      "href": "https://www.docnyc.net/film/once-upon-a-time-in-harlem/",
-      "image": "/chrisfilmguide/images/week15/harlem.webp"
-    },
-    "threeasfour": {
-      "title": "threeASFOUR: FULL CIRCLE",
-      "year": "2026",
-      "region": "United States",
-      "director": "Sean Ono Lennon & Brian C. González",
-      "type": "Artist documentary",
-      "venue": "Film Forum",
-      "when": "Nov 13–19 · daily; Q&As Fri/Sat 7:00 PM, Sun 2:30 PM",
-      "format": "DCP · 95 min",
-      "event": "Fri Q&A sold out with 30-minute standby; Sat/Sun Q&As on official listing",
-      "tags": [
-        "ARTISTS AT WORK",
-        "Q&A",
-        "NYC PREMIERE"
-      ],
-      "text": "The downtown fashion collective becomes a study of collaboration, rent pressure and the decision to keep experimenting without commercial security. Friday is sold out with an official standby line; choose Saturday or Sunday for the same core guests rather than manufacturing urgency around returns.",
-      "href": "https://filmforum.org/film/threeasfour-full-circle",
-      "image": "/chrisfilmguide/images/week15/threeasfour.webp"
-    },
-    "nuisance": {
-      "title": "Nuisance Bear",
-      "year": "2026",
-      "region": "Canada",
-      "director": "Jack Weisman & Gabriela Osio Vanden",
-      "type": "Observational documentary",
-      "venue": "Village East by Angelika",
-      "when": "Fri Nov 13 · 12:45 PM",
-      "format": "DCP · 88 min",
-      "event": "DOC NYC Winner’s Circle screening; tickets on sale",
-      "tags": [
-        "SUNDANCE 2026 · U.S. DOCUMENTARY COMPETITION",
-        "GRAND JURY PRIZE",
-        "INDIGENOUS PERSPECTIVE"
-      ],
-      "text": "The Sundance winner observes Churchill’s polar-bear tourism from Inuit and animal perspectives, turning “nuisance” back on the settler system that coined it. This festival screening precedes MUBI’s December theatrical release.",
-      "href": "https://www.docnyc.net/film/nuisance-bear/",
-      "image": "/chrisfilmguide/images/week15/nuisance.webp"
-    },
-    "minotaur": {
-      "title": "Minotaur",
-      "year": "2026",
-      "region": "France / Russia",
-      "director": "Andrey Zvyagintsev",
-      "type": "Political thriller",
-      "venue": "MoMA / Angelika / FLC",
-      "when": "Tue Nov 17 · 7:00 PM MoMA; Thu Nov 19 · 6:00 PM Angelika; Nov 20 FLC Q&As",
-      "format": "DCP · 139 min",
-      "event": "MoMA and opening-weekend screenings followed by Andrey Zvyagintsev conversations",
-      "tags": [
-        "CANNES 2026 · COMPETITION",
-        "GRAND PRIX",
-        "DIRECTOR Q&A"
-      ],
-      "text": "Zvyagintsev turns marital suspicion and wartime conscription into a study of private and state corruption. The MoMA conversation is inside this week; if unavailable, opening weekend adds more director-bearing sessions.",
-      "href": "https://www.moma.org/calendar/film/5953",
-      "image": "/chrisfilmguide/images/week15/minotaur.webp"
-    },
     "yangbeach": {
       "title": "That Day, on the Beach / 海灘的一天",
       "year": "1983",
@@ -298,17 +7,269 @@
       "director": "Edward Yang",
       "type": "Modernist family epic",
       "venue": "Metrograph",
-      "when": "Nov 20 · 5:30 PM; Nov 21 · 12:00 PM; Nov 22 · see listing",
-      "format": "DCP · 166 min",
-      "event": "Tickets on sale",
+      "when": "Nov 20–25 · Fri 5:30 PM; Sat 12:00 PM; Sun 3:20 PM; Mon 6:15 PM; Tue 6:30 PM; Wed 9:15 PM",
+      "format": "New 2K restoration · DCP · 166 min",
+      "event": "U.S. theatrical premiere; tickets on sale",
       "tags": [
+        "#1 TOP PICK",
         "SPECIAL FOCUS",
         "EDWARD YANG",
-        "TAIWANESE NEW WAVE"
+        "NEW 2K RESTORATION"
       ],
-      "text": "Yang’s first feature lets memory, marriage and modernization accumulate across decades. Three announced shows make this next weekend’s essential direct-focus repertory date.",
+      "text": "Yang’s first feature already contains the layered memory structure, moral ambiguity and changing Taiwan that would define his mature work. The new 2K restoration and six-show run make this the week’s clearest priority: rare, direct-focus, and flexible enough to schedule around one-night events.",
       "href": "https://metrograph.com/film/?vista_film_id=9999001444",
-      "image": "/chrisfilmguide/images/week15/yangbeach.webp"
+      "image": "/chrisfilmguide/images/week16/yangbeach.webp"
+    },
+    "possible": {
+      "title": "Possible Love + Heartbeat / 가능한 사랑",
+      "year": "2026 / 2022",
+      "region": "South Korea",
+      "director": "Lee Chang-dong",
+      "type": "Drama + short-film premiere",
+      "venue": "Paris Theater",
+      "when": "Tue Nov 24 · 6:30 PM",
+      "format": "Possible Love on 35mm + Heartbeat on DCP · 192 min total",
+      "event": "U.S. premiere of Heartbeat; tickets currently offered on the official page",
+      "tags": [
+        "#2 TOP PICK",
+        "SPECIAL FOCUS",
+        "LEE CHANG-DONG",
+        "35MM",
+        "U.S. PREMIERE"
+      ],
+      "text": "You have already seen Possible Love, so the reason to return is the presentation: Lee’s feature on 35mm, preceded by the U.S. premiere of his 28-minute short Heartbeat. It closes New York’s first complete Lee Chang-dong retrospective and is the week’s strongest format-and-rarity upgrade.",
+      "href": "https://www.paristheaternyc.com/film/possible-love-heartbeat-paris",
+      "image": "/chrisfilmguide/images/week15/possible.webp"
+    },
+    "tickets": {
+      "title": "Tickets",
+      "year": "2005",
+      "region": "Italy / United Kingdom / Iran",
+      "director": "Ermanno Olmi, Abbas Kiarostami & Ken Loach",
+      "type": "Anthology road film",
+      "venue": "Metrograph",
+      "when": "Fri Nov 20 · 6:15 PM",
+      "format": "DCP · 109 min",
+      "event": "One listed screening; tickets on sale",
+      "tags": [
+        "#3 TOP PICK",
+        "SPECIAL FOCUS",
+        "ABBAS KIAROSTAMI",
+        "RARE SCREENING"
+      ],
+      "text": "Three filmmakers share one train journey without flattening their distinct moral perspectives. Kiarostami’s contribution makes this a direct-focus rarity, while the linked anthology form echoes your interest in who frames other people’s stories and how ethical meaning shifts between observers.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999005101",
+      "image": "/chrisfilmguide/images/week16/tickets.webp"
+    },
+    "allofsudden": {
+      "title": "All of a Sudden / Soudain",
+      "year": "2026",
+      "region": "France / Japan / Germany / Belgium",
+      "director": "Ryūsuke Hamaguchi",
+      "type": "Humanist drama",
+      "venue": "Film Forum",
+      "when": "Fri Nov 20 · 6:30 PM; Sun Nov 22 · 12:30 PM",
+      "format": "DCP · 196 min",
+      "event": "Q&A with Ryūsuke Hamaguchi after both sneak previews",
+      "tags": [
+        "SPECIAL FOCUS",
+        "DIRECTOR Q&A",
+        "CANNES 2026 · COMPETITION"
+      ],
+      "text": "Because the film already moved you deeply at NYFF, these are valuable only as discussion upgrades. Friday conflicts directly with Tickets and the Rossellini events; Sunday is the cleaner Hamaguchi option if you did not attend the FLC Q&As this week.",
+      "href": "https://filmforum.org/film/all-of-a-sudden",
+      "image": "/chrisfilmguide/images/week15/allofsudden.webp"
+    },
+    "voyage": {
+      "title": "Voyage to Italy / Viaggio in Italia",
+      "year": "1954",
+      "region": "Italy / France",
+      "director": "Roberto Rossellini",
+      "type": "Modernist marriage drama",
+      "venue": "Film Forum",
+      "when": "Fri Nov 20 · 5:30 & 8:10 PM; Sat 12:20; Sun 9:10; Mon 2:45 & 8:40 PM",
+      "format": "New 4K restoration · 97 min",
+      "event": "Fri 5:30 and 8:10 PM introduced by Isabella Rossellini",
+      "tags": [
+        "NEW 4K RESTORATION",
+        "ISABELLA ROSSELLINI INTRO",
+        "CANON"
+      ],
+      "text": "Rossellini turns a failing marriage and the ruins of Naples into a cinema of estrangement, looking and historical pressure. The New York premiere restoration anchors the 26-film retrospective; Isabella Rossellini’s two Friday introductions make those sessions the occasion.",
+      "href": "https://filmforum.org/series/rossellini",
+      "image": "/chrisfilmguide/images/week16/rossellini.webp"
+    },
+    "rome": {
+      "title": "Rome, Open City / Roma città aperta",
+      "year": "1945",
+      "region": "Italy",
+      "director": "Roberto Rossellini",
+      "type": "Neorealist resistance drama",
+      "venue": "Film Forum",
+      "when": "Sat Nov 21 · 2:30 & 7:20 PM; Sun 2:40; Mon 12:15; Thu 2:30 PM",
+      "format": "DCP; Thu 35mm · 103 min",
+      "event": "Sat 7:20 PM introduced by Ingrid and Isabella Rossellini",
+      "tags": [
+        "ALL-TIME CLASSIC",
+        "35MM THU",
+        "INGRID + ISABELLA ROSSELLINI"
+      ],
+      "text": "The film’s urgency comes from its collision of documentary texture, melodrama and anti-fascist resistance. Saturday’s family introduction is the event; Thursday’s 35mm show is the format choice.",
+      "href": "https://filmforum.org/series/rossellini",
+      "image": "/chrisfilmguide/images/week16/rossellini.webp"
+    },
+    "rose": {
+      "title": "Rose",
+      "year": "2026",
+      "region": "Austria / Germany",
+      "director": "Markus Schleinzer",
+      "type": "Historical identity drama",
+      "venue": "MoMA",
+      "when": "Fri Nov 20 · 7:00 PM",
+      "format": "DCP · 94 min",
+      "event": "Conversation with Markus Schleinzer after the film; limited Contenders inventory / standby",
+      "tags": [
+        "BERLINALE 2026 · COMPETITION",
+        "MUBI",
+        "DIRECTOR CONVERSATION"
+      ],
+      "text": "Sandra Hüller plays a woman who survives by assuming a dead soldier’s identity in a village built around patriarchal inheritance. Its unstable performance of truth and the filmmaker conversation make it a close thematic match, but it collides with Tickets, Hamaguchi and Rossellini on Friday.",
+      "href": "https://www.moma.org/calendar/events/11810",
+      "image": "/chrisfilmguide/images/week16/rose.webp"
+    },
+    "josephine": {
+      "title": "Josephine",
+      "year": "2026",
+      "region": "United States",
+      "director": "Beth de Araújo",
+      "type": "Childhood trauma drama",
+      "venue": "IFC Center",
+      "when": "Nov 20–26 · Fri 10:35 AM, 1:10, 2:50, 4:00, 6:50, 8:25 & 9:40 PM",
+      "format": "DCP · 118 min",
+      "event": "Fri 6:50 Q&A sold out; Fri 9:40 extended intro; Sat 4:00 & 6:50 Q&As with Gemma Chan / Sean Wang",
+      "tags": [
+        "SUNDANCE 2026 · U.S. DRAMATIC COMPETITION",
+        "GRAND JURY + AUDIENCE AWARDS",
+        "GUESTS"
+      ],
+      "text": "Sundance’s double winner follows a child after witnessing violence, withholding easy judgment from the adults who cannot restore her sense of safety. The Saturday Gemma Chan conversations are the best remaining event-bearing choices; the Friday 6:50 Q&A is officially sold out.",
+      "href": "https://www.ifccenter.com/films/josephine/",
+      "image": "/chrisfilmguide/images/week16/josephine.webp"
+    },
+    "minotaur": {
+      "title": "Minotaur",
+      "year": "2026",
+      "region": "France / Latvia / Germany",
+      "director": "Andrey Zvyagintsev",
+      "type": "Political thriller",
+      "venue": "FLC / Angelika / BAM",
+      "when": "Nov 20–26 · FLC Fri 12:00, 3:00, 6:30 & 9:45 PM; additional daily sessions",
+      "format": "DCP · 142 min",
+      "event": "Fri 3:00 & 6:30 PM FLC Q&As; standard sessions subject to MUBI GO app eligibility",
+      "tags": [
+        "MUBI GO",
+        "CANNES 2026 · COMPETITION",
+        "GRAND PRIX",
+        "DIRECTOR Q&A"
+      ],
+      "text": "Zvyagintsev joins marital suspicion, corporate coercion and wartime conscription in a study of private and state corruption. MUBI GO makes a standard session the week’s easiest value; the director Q&As are premium events and should be booked separately.",
+      "href": "https://www.filmlinc.org/films/minotaur/",
+      "image": "/chrisfilmguide/images/week15/minotaur.webp"
+    },
+    "taste": {
+      "title": "Taste of Cherry / طعم گیلاس",
+      "year": "1997",
+      "region": "Iran",
+      "director": "Abbas Kiarostami",
+      "type": "Existential road film",
+      "venue": "Roxy Cinema",
+      "when": "Wed Nov 25 · 9:30 PM",
+      "format": "DCP · 95 min",
+      "event": "Cinema Tehran presentation; one listed screening",
+      "tags": [
+        "SPECIAL FOCUS",
+        "KIAROSTAMI",
+        "ONE SHOW"
+      ],
+      "text": "You know the film well, but a single Cinema Tehran presentation still deserves prominent notice. Kiarostami turns the search for a witness into a question about looking, intervention and whether a filmmaker can ethically leave another person’s life unresolved.",
+      "href": "https://www.roxycinemanewyork.com/now-showing/",
+      "image": "/chrisfilmguide/images/week15/taste.webp"
+    },
+    "yousee": {
+      "title": "You Can See Everything",
+      "year": "2026",
+      "region": "United States",
+      "director": "Nathan Fielder & Lance Oppenheim",
+      "type": "Self-reflexive documentary",
+      "venue": "Roxy Cinema",
+      "when": "Wed Nov 25 · 6:00 PM",
+      "format": "DCP · 174 min · A24",
+      "event": "NYC return; additional Fri Nov 27 screening",
+      "tags": [
+        "A24",
+        "HIGH-PRIORITY MATCH",
+        "DOCUMENTARY ETHICS"
+      ],
+      "text": "This remains the durable personal-match example: performance, consent and manipulation become inseparable from authorship and public controversy. You already saw it, so prioritize the Roxy return only for a rewatch or companion; its same-night pairing with Taste of Cherry creates a striking ethics-of-looking double.",
+      "href": "https://www.roxycinemanewyork.com/now-showing/",
+      "image": "/chrisfilmguide/images/week15/yousee.webp"
+    },
+    "history": {
+      "title": "The History of Concrete",
+      "year": "2026",
+      "region": "United States",
+      "director": "John Wilson",
+      "type": "Essay documentary / memoir",
+      "venue": "IFC Center",
+      "when": "Fri Nov 20 · 10:40 AM, 5:45 & 7:35 PM; continuing run",
+      "format": "DCP · 101 min",
+      "event": "Regular screenings; no guest announced this week",
+      "tags": [
+        "SUNDANCE 2026 · PREMIERES",
+        "DOCUMENTARY AUTHORSHIP",
+        "FORMALLY PLAYFUL"
+      ],
+      "text": "Wilson tries to force an unruly documentary into a marketable formula, exposing the gap between a filmmaker’s stated plan and the meanings generated by accidents, subjects and editing. That makes it an unusually direct match for your interest in nonfiction form and artists’ responsibility.",
+      "href": "https://www.ifccenter.com/films/the-history-of-concrete/",
+      "image": "/chrisfilmguide/images/week16/history.webp"
+    },
+    "rateitx": {
+      "title": "Rate It X",
+      "year": "1986",
+      "region": "United States",
+      "director": "Lucy Winer & Paula de Koenigsberg",
+      "type": "Feminist media documentary",
+      "venue": "IFC Center",
+      "when": "Fri Nov 20 · 1:40 & 6:20 PM; Sat Nov 21 · 6:20 PM Q&A",
+      "format": "New 4K restoration · DCP · 93 min",
+      "event": "Fri/Sat 6:20 PM Q&As with both directors",
+      "tags": [
+        "NEW 4K RESTORATION",
+        "DIRECTOR Q&A",
+        "MEDIA ETHICS"
+      ],
+      "text": "The directors confront men who manufacture sexual stereotypes and let their self-justifications expose the system. Its ethics of interview, power and representation fit your documentary interests, while the restored guest sessions give the rerelease a clear reason to see it now.",
+      "href": "https://www.ifccenter.com/films/rate-it-x/",
+      "image": "/chrisfilmguide/images/week16/rateitx.webp"
+    },
+    "host": {
+      "title": "The Host / 괴물",
+      "year": "2006",
+      "region": "South Korea",
+      "director": "Bong Joon Ho",
+      "type": "Creature feature / political satire",
+      "venue": "IFC Center",
+      "when": "Nov 20–26 · Fri 12:55, 3:35, 6:30 & 9:25 PM; see daily listing",
+      "format": "DCP · 119 min",
+      "event": "New repertory engagement; tickets on sale",
+      "tags": [
+        "ASIAN CINEMA",
+        "CULT CANON",
+        "BONG JOON HO"
+      ],
+      "text": "Bong’s monster movie binds family melodrama, slapstick and institutional failure into a single propulsive form. It is less rare than the direct-focus screenings, but it belongs above the catch-all grid because it matches your taste for influential cult cinema that remains politically sharp.",
+      "href": "https://www.ifccenter.com/films/the-host-2/",
+      "image": "/chrisfilmguide/images/week16/host.webp"
     },
     "cameron": {
       "title": "Cameron Winter at Carnegie Hall",
@@ -318,15 +279,15 @@
       "type": "Concert film",
       "venue": "BAM Rose Cinemas",
       "when": "Nov 20–24 · multiple daily sessions",
-      "format": "35mm · 90 min",
+      "format": "35mm · 90 min · A24",
       "event": "Limited engagement; tickets on sale",
       "tags": [
-        "35MM",
         "A24",
+        "35MM",
         "PAUL THOMAS ANDERSON"
       ],
-      "text": "Anderson’s 35mm record of Cameron Winter’s Carnegie Hall performance is a tactile, stripped-down counterpoint to a season of narrative premieres. Book an early session if the format matters; the run begins next Friday.",
-      "href": "https://www.bam.org/film/2026/cameron-winter",
+      "text": "Anderson’s 35mm record of Cameron Winter’s Carnegie Hall performance is a tactile study of performer, audience and cinematic mediation. The format matters more than urgency: choose a convenient session after the one-offs.",
+      "href": "https://www.bam.org/film/2026/cameron-winter-at-carnegie-hall",
       "image": "/chrisfilmguide/images/week15/cameron.webp"
     },
     "blackox": {
@@ -340,63 +301,84 @@
       "format": "Exhibition format per official listing",
       "event": "Dates confirmed; monitor official showtimes",
       "tags": [
-        "JAPAN / TAIWAN",
+        "ASIAN CINEMA",
         "RARE RELEASE",
         "NATURE / RITUAL"
       ],
-      "text": "Tamura’s nearly wordless communion between a man and an ox draws on Zen painting and rural labor rather than narrative momentum. Its short FLC engagement is the most distinctive Asian release inside the 30-day window.",
-      "href": "https://www.moma.org/calendar/film/5957",
+      "text": "A nearly wordless communion between a man and an ox draws on Zen painting and rural labor rather than narrative momentum. The short MoMA engagement is the most distinctive Asian opening inside the 30-day window.",
+      "href": "https://www.moma.org/calendar/film/5958",
       "image": "/chrisfilmguide/images/week15/blackox.webp"
     },
-    "yousee": {
-      "title": "You Can See Everything",
+    "nuisance": {
+      "title": "Nuisance Bear",
       "year": "2026",
-      "region": "United States",
-      "director": "Nathan Fielder & Lance Oppenheim",
-      "type": "Self-reflexive documentary",
-      "venue": "Roxy Cinema",
-      "when": "Wed Nov 25 · 6:00 PM; Fri Nov 27 · see listing",
-      "format": "DCP · 174 min · A24",
-      "event": "NYC return announced; tickets on sale",
+      "region": "Canada",
+      "director": "Jack Weisman & Gabriela Osio Vanden",
+      "type": "Observational documentary",
+      "venue": "IFC Center",
+      "when": "Opens Fri Dec 4",
+      "format": "DCP · 88 min · MUBI",
+      "event": "NYC theatrical opening confirmed; showtimes pending",
       "tags": [
-        "A24",
-        "HIGH-PRIORITY MATCH",
-        "DOCUMENTARY ETHICS",
-        "NYC RETURN"
+        "MUBI",
+        "SUNDANCE 2026 · U.S. DOCUMENTARY COMPETITION",
+        "GRAND JURY PRIZE"
       ],
-      "text": "This is the durable personal-match example: performance, consent and manipulation become inseparable from nonfiction authorship and public controversy. The Roxy return gives you a concrete chance to revisit or recommend it after the earlier citywide run.",
-      "href": "https://www.roxycinemanewyork.com/now-showing/",
-      "image": "/chrisfilmguide/images/week15/yousee.webp"
+      "text": "The Sundance winner observes polar-bear tourism from Inuit and animal perspectives, reversing the label “nuisance” onto the settler system that coined it. The MUBI opening is confirmed, but no guest has been announced.",
+      "href": "https://www.ifccenter.com/coming-soon/",
+      "image": "/chrisfilmguide/images/week15/nuisance.webp"
     },
-    "taste": {
-      "title": "Taste of Cherry / طعم گیلاس",
-      "year": "1997",
-      "region": "Iran",
-      "director": "Abbas Kiarostami",
-      "type": "Existential road film",
-      "venue": "Roxy Cinema",
-      "when": "Wed Nov 25 · 9:30 PM",
-      "format": "DCP · 95 min",
-      "event": "Cinema Tehran presentation; tickets on sale",
+    "friendshouse": {
+      "title": "The Friend’s House Is Here",
+      "year": "2026",
+      "region": "Iran / United States",
+      "director": "Maryam Ataei & Hossein Keshavarz",
+      "type": "Documentary portrait",
+      "venue": "Film Forum",
+      "when": "Opens Fri Dec 4; Q&As Dec 4 at 7:45 PM and Dec 5 at 5:30 PM",
+      "format": "DCP · runtime per official listing",
+      "event": "Both filmmakers in person for opening-weekend Q&As",
       "tags": [
-        "SPECIAL FOCUS",
-        "KIAROSTAMI",
-        "ONE SHOW"
+        "IRANIAN CINEMA",
+        "FILMMAKER Q&A",
+        "NEW RELEASE"
       ],
-      "text": "Kiarostami turns a drive through Tehran’s outskirts into an inquiry about death, spectatorship and the ethical limits of looking. This single Cinema Tehran presentation is the most important newly announced direct-focus repertory date.",
-      "href": "https://www.roxycinemanewyork.com/now-showing/",
-      "image": "/chrisfilmguide/images/week15/taste.webp"
+      "text": "A portrait of Iranian actress and filmmaker Behnaz Jafari links cinema, censorship and the social life built around filmmaking. The opening Q&As make this more than a general release date and a strong Middle Eastern-cinema priority.",
+      "href": "https://filmforum.org/events",
+      "image": "/chrisfilmguide/images/week14/gentlecreature.webp"
+    },
+    "roseopen": {
+      "title": "Rose",
+      "year": "2026",
+      "region": "Austria / Germany",
+      "director": "Markus Schleinzer",
+      "type": "Historical identity drama",
+      "venue": "IFC Center",
+      "when": "Opens Fri Dec 11",
+      "format": "DCP · 94 min · MUBI",
+      "event": "NYC theatrical opening confirmed; showtimes pending",
+      "tags": [
+        "MUBI",
+        "BERLINALE 2026 · COMPETITION",
+        "AWARD WINNER"
+      ],
+      "text": "If the MoMA conversation is inaccessible, the normal IFC run offers the film without Contenders scarcity. The gendered performance of identity and community complicity remains a close thematic fit.",
+      "href": "https://www.ifccenter.com/coming-soon/",
+      "image": "/chrisfilmguide/images/week16/rose.webp"
     }
   },
   "picks": [
+    "yangbeach",
+    "possible",
+    "tickets",
     "allofsudden",
-    "lost",
-    "anna",
-    "naza",
-    "lantern",
-    "pervert",
+    "voyage",
+    "rose",
+    "josephine",
+    "taste",
+    "history",
     "minotaur",
-    "mouse"
+    "rateitx"
   ],
   "sections": [
     [
@@ -404,9 +386,12 @@
       "01 / 🎯 SPECIAL FOCUS",
       "Direct matches and personal signals",
       [
+        "yangbeach",
+        "possible",
+        "tickets",
         "allofsudden",
-        "lost",
-        "possible"
+        "taste",
+        "yousee"
       ]
     ],
     [
@@ -414,9 +399,11 @@
       "02 / 🌏 ASIAN CINEMA",
       "East Asia and the Middle East",
       [
-        "anna",
-        "lantern",
-        "possible"
+        "yangbeach",
+        "possible",
+        "tickets",
+        "taste",
+        "host"
       ]
     ],
     [
@@ -424,19 +411,21 @@
       "04 / 🏆 FESTIVAL",
       "Recent priority-festival selections screening in NYC",
       [
-        "allofsudden",
-        "nuisance"
+        "minotaur",
+        "josephine",
+        "rose",
+        "history"
       ]
     ],
     [
       "classics",
       "03 / 🎞 ALL-TIME CLASSICS",
-      "Restorations and radical canon",
+      "Restorations, prints and radical canon",
       [
-        "lost",
-        "anna",
-        "lantern",
-        "devils"
+        "voyage",
+        "rome",
+        "taste",
+        "host"
       ]
     ],
     [
@@ -444,20 +433,19 @@
       "05 / 🆕 NEW HITS",
       "Current independent and international releases",
       [
-        "mouse",
-        "fatherland",
-        "bitter"
+        "minotaur",
+        "josephine",
+        "cameron"
       ]
     ],
     [
       "worth",
       "06 / ⭐ WORTH SEEING",
-      "Nonfiction, artists and guest-bearing screenings",
+      "Documentary form, media ethics and guest-bearing screenings",
       [
-        "naza",
-        "pervert",
-        "harlem",
-        "threeasfour"
+        "history",
+        "rateitx",
+        "yousee"
       ]
     ],
     [
@@ -465,8 +453,8 @@
       "07 / 🎥 OTHER NOTEWORTHY SCREENINGS",
       "Strong alternatives with a distinct reason to go",
       [
-        "nuisance",
-        "minotaur"
+        "rose",
+        "allofsudden"
       ]
     ]
   ],
@@ -474,379 +462,327 @@
     [
       {
         "venue": "Metrograph",
-        "title": "Playback",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005081"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "In Bed with Victoria — Virginie Efira intro",
-        "times": [
-          "9:15 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005082"
-      },
-      {
-        "venue": "MoMA",
-        "title": "Josephine — Beth de Araújo conversation",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://www.moma.org/calendar/events/11803"
-      },
-      {
-        "venue": "Roxy",
-        "title": "Harakiri, I Miss You — filmmaker Q&A",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://www.roxycinemanewyork.com/upcoming-events/"
-      }
-    ],
-    [
-      {
-        "venue": "Metrograph",
-        "title": "And Your Bird Can Sing + August 8th",
+        "title": "Memento — 35mm",
         "times": [
           "3:10 PM"
         ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005084"
+        "href": "https://metrograph.com/film/?vista_film_id=9999000289"
       },
       {
         "venue": "Metrograph",
-        "title": "All the Long Nights",
+        "title": "The State of Things",
         "times": [
-          "5:40 PM"
+          "8:35 PM"
         ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005085"
+      "href": "https://metrograph.com/film/?vista_film_id=9999002621"
       },
       {
-        "venue": "BAM",
-        "title": "Self Portraits — Akerman and Godard",
+        "venue": "Metrograph",
+        "title": "Suspiria — 4K",
         "times": [
-          "6:45 PM"
+          "11:00 PM"
         ],
-        "href": "https://www.bam.org/film/2026/filming-filmmakers"
+      "href": "https://metrograph.com/film/?vista_film_id=9999004419"
       },
       {
         "venue": "MoMA",
-        "title": "Sergei Loznitsa: The Early Films",
+        "title": "The Little Mermaid — Christopher Small intro",
         "times": [
-          "1:30 PM"
+          "6:30 PM"
         ],
         "href": "https://www.moma.org/calendar/film/"
       },
       {
-        "venue": "Nitehawk Prospect Park",
-        "title": "Castle in the Sky — 35mm",
-        "times": [
-          "12:00 PM"
-        ],
-        "href": "https://nitehawkcinema.com/prospectpark/movies/castle-in-the-sky/"
-      }
-    ],
-    [
-      {
-        "venue": "Anthology",
-        "title": "Une simple histoire — 16mm",
-        "times": [
-          "4:15 PM"
-        ],
-        "href": "https://www.anthologyfilmarchives.org/film_screenings/calendar"
-      },
-      {
         "venue": "Roxy",
-        "title": "Losing Ground",
-        "times": [
-          "3:00 PM"
-        ],
-        "href": "https://www.roxycinemanewyork.com/now-showing/"
-      },
-      {
-        "venue": "Roxy",
-        "title": "Gorilla Gorilla — filmmaker Q&A",
-        "times": [
-          "5:00 PM"
-        ],
-        "href": "https://www.roxycinemanewyork.com/screenings/gorilla-gorilla-qa/"
-      },
-      {
-        "venue": "Scandinavia House",
-        "title": "Inside Gaza — Hélène Lam Trong Q&A",
-        "times": [
-          "2:00 PM"
-        ],
-        "href": "https://www.scandinaviahouse.org/events/inside-gaza/"
-      }
-    ],
-    [
-      {
-        "venue": "Anthology",
-        "title": "Dorsky Program 1 — 16mm",
+        "title": "Dinner With Friends — Sasha Leigh Henry Q&A",
         "times": [
           "7:00 PM"
         ],
-        "href": "https://www.anthologyfilmarchives.org/film_screenings/series/62251"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "News From Home",
-        "times": [
-          "see listing"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999000425"
-      },
-      {
-        "venue": "BAM",
-        "title": "Jacques Rivette, the Night Watchman",
-        "times": [
-          "see listing"
-        ],
-        "href": "https://www.bam.org/film/2026/filming-filmmakers"
-      },
-      {
-        "venue": "Paris Theater",
-        "title": "The Altruists + The Imitation Game — free Q&A",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://www.paristheaternyc.com/film/the-altruists-paris"
-      }
-    ],
-    [
-      {
-        "venue": "Anthology",
-        "title": "Jerome Hiler Program 2 — 16mm",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://www.anthologyfilmarchives.org/film_screenings/series/62251"
+        "href": "https://www.roxycinemanewyork.com/events/qa-with-sasha-leigh-henry/"
       },
       {
         "venue": "Anthology",
-        "title": "Devo: Restorations and Revelations — Q&A",
-        "times": [
-          "7:30 PM"
-        ],
-        "href": "https://www.anthologyfilmarchives.org/film_screenings/calendar"
-      },
-      {
-        "venue": "BAM",
-        "title": "Sunshine Express — Q&A",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://www.bam.org/film/2026/arteeast-sunshine"
-      },
-      {
-        "venue": "BAM",
-        "title": "On Straub-Huillet",
-        "times": [
-          "9:30 PM"
-        ],
-        "href": "https://www.bam.org/film/2026/filming-filmmakers"
-      }
-    ],
-    [
-      {
-        "venue": "BAM",
-        "title": "Burden of Dreams",
-        "times": [
-          "see listing"
-        ],
-        "href": "https://www.bam.org/film/2026/filming-filmmakers"
-      },
-      {
-        "venue": "BAM",
-        "title": "Making Do the Right Thing + Parlons grand-mère",
-        "times": [
-          "see listing"
-        ],
-        "href": "https://www.bam.org/film/2026/filming-filmmakers"
-      },
-      {
-        "venue": "DOC NYC",
-        "title": "Acting Like Women — filmmakers Q&A",
-        "times": [
-          "6:45 PM"
-        ],
-        "href": "https://www.docnyc.net/program/?theme%5B%5D=1554"
-      },
-      {
-        "venue": "DOC NYC",
-        "title": "Dryads — Miguel Eek Q&A",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://www.docnyc.net/2026-festival/5-films-for-5-7/"
-      }
-    ],
-    [
-      {
-        "venue": "Roxy",
-        "title": "Tár + Candide Quartet live performance",
-        "times": [
-          "6:00 PM"
-        ],
-        "href": "https://www.roxycinemanewyork.com/now-showing/"
-      },
-      {
-        "venue": "Anthology",
-        "title": "Theresa Hak Kyung Cha: Cinematic Correspondences",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://www.anthologyfilmarchives.org/film_screenings/calendar"
-      },
-      {
-        "venue": "MoMA",
-        "title": "Victory Day",
-        "times": [
-          "4:00 PM"
-        ],
-        "href": "https://www.moma.org/calendar/"
-      },
-      {
-        "venue": "MoMA",
-        "title": "Mr. Landsbergis",
+        "title": "Galaxie — 16mm",
         "times": [
           "6:30 PM"
         ],
-        "href": "https://www.moma.org/calendar/"
+        "href": "https://www.anthologyfilmarchives.org/film_screenings/series/film_screenings/programs/"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Gunvor Nelson Program 1 — 16mm, Lynne Sachs intro",
+        "times": [
+          "3:15 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999005097"
       },
       {
-        "venue": "DOC NYC",
-        "title": "Closing Night: Totality",
+        "venue": "Metrograph",
+        "title": "Ghost World — editor Q&A",
+        "times": [
+          "5:10 PM"
+        ],
+      "href": "https://metrograph.com/film/?vista_film_id=9999000822"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "The Ascent",
+        "times": [
+          "8:00 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999003425"
+      },
+      {
+        "venue": "MoMA",
+        "title": "Possible Love",
+        "times": [
+          "5:00 PM"
+        ],
+        "href": "https://www.moma.org/calendar/film/5953"
+      },
+      {
+        "venue": "Roxy",
+        "title": "In the Hand of Dante — Julian Schnabel / Willem Dafoe Q&A",
+        "times": [
+          "3:30 PM"
+        ],
+        "href": "https://www.roxycinemanewyork.com/screenings/in-the-hand-of-dante/"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Paisan — 35mm",
+        "times": [
+          "4:45 PM"
+        ],
+        "href": "https://filmforum.org/series/rossellini"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Gunvor Nelson Programs 2 & 3 — 16mm introductions",
+        "times": [
+          "1:15 PM",
+          "3:15 PM"
+        ],
+      "href": "https://metrograph.com/gunvor-nelson/"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Memento — 35mm",
+        "times": [
+          "6:35 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000289"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Little Fugitive — Mary Engel intro",
+        "times": [
+          "11:00 AM"
+        ],
+        "href": "https://filmforum.org/events"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "L’Amore — 35mm",
+        "times": [
+          "12:50 PM"
+        ],
+        "href": "https://filmforum.org/series/rossellini"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Germany, Year Zero — 35mm",
+        "times": [
+          "7:25 PM"
+        ],
+        "href": "https://filmforum.org/series/rossellini"
+      },
+      {
+        "venue": "Roxy",
+        "title": "Dinner With Friends — Sasha Leigh Henry Q&A",
+        "times": [
+          "3:00 PM"
+        ],
+        "href": "https://www.roxycinemanewyork.com/events/qa-with-sasha-leigh-henry/"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean — 4K",
+        "times": [
+          "4:00 PM"
+        ],
+      "href": "https://metrograph.com/film/?vista_film_id=9999003186"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Spellbound — 4K",
+        "times": [
+          "4:10 PM"
+        ],
+      "href": "https://metrograph.com/neuro-noir/"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Lady Windermere’s Fan — 35mm, David Weir intro",
+        "times": [
+          "6:30 PM"
+        ],
+        "href": "https://filmforum.org/events"
+      },
+      {
+        "venue": "Roxy",
+        "title": "Mean Streets — 35mm, Mark Binelli / Manuel Gonzales Q&A",
+        "times": [
+          "7:00 PM"
+        ],
+        "href": "https://www.roxycinemanewyork.com/now-showing/"
+      },
+      {
+        "venue": "Roxy",
+        "title": "Wings of Desire",
+        "times": [
+          "10:00 PM"
+        ],
+        "href": "https://www.roxycinemanewyork.com/now-showing/"
+      }
+    ],
+    [
+      {
+        "venue": "Film Forum",
+        "title": "Germany, Year Zero — 35mm",
+        "times": [
+          "12:15 PM"
+        ],
+        "href": "https://filmforum.org/series/rossellini"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Nelly and Monsieur Arnaud — Emmanuelle Béart conversation",
+        "times": [
+          "6:10 PM"
+        ],
+        "href": "https://filmforum.org/events"
+      },
+      {
+        "venue": "MoMA",
+        "title": "Hope",
+        "times": [
+          "7:00 PM"
+        ],
+        "href": "https://www.moma.org/calendar/film/5953"
+      },
+      {
+        "venue": "Roxy",
+        "title": "Hannah and Her Sisters — 35mm",
+        "times": [
+          "7:00 PM"
+        ],
+        "href": "https://www.roxycinemanewyork.com/now-showing/"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Drive",
+        "times": [
+          "9:45 PM"
+        ],
+      "href": "https://metrograph.com/film/?vista_film_id=9999003324"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Suzhou River",
+        "times": [
+          "3:15 PM"
+        ],
+      "href": "https://metrograph.com/film/?vista_film_id=9999003167"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Come Back to the 5 & Dime, Jimmy Dean, Jimmy Dean — 4K",
+        "times": [
+          "7:00 PM"
+        ],
+      "href": "https://metrograph.com/film/?vista_film_id=9999003186"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "General Della Rovere — 35mm",
+        "times": [
+          "12:15 PM"
+        ],
+        "href": "https://filmforum.org/series/rossellini"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "The Man with a Cross — 35mm",
+        "times": [
+          "5:40 PM"
+        ],
+        "href": "https://filmforum.org/series/rossellini"
+      },
+      {
+        "venue": "BAM",
+        "title": "Elsinore — opening day",
         "times": [
           "see listing"
         ],
-        "href": "https://www.docnyc.net/program/"
+        "href": "https://www.bam.org/film/"
+      }
+    ],
+    [
+      {
+        "venue": "Film Forum",
+        "title": "The Rossellinis",
+        "times": [
+          "12:20 PM"
+        ],
+        "href": "https://filmforum.org/series/rossellini"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "The Flowers of St. Francis — Isabella Rossellini intro",
+        "times": [
+          "4:45 PM"
+        ],
+        "href": "https://filmforum.org/events"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Europa ’51 — Isabella Rossellini intro",
+        "times": [
+          "7:10 PM"
+        ],
+        "href": "https://filmforum.org/events"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Rome, Open City — 35mm",
+        "times": [
+          "2:30 PM"
+        ],
+        "href": "https://filmforum.org/series/rossellini"
       }
     ]
   ],
   "soon": [
-    "yangbeach",
-    "possible",
-    "taste",
-    "yousee"
+    "yousee",
+    "blackox",
+    "nuisance",
+    "roseopen"
   ],
   "releases": [
-    "minotaur",
-    "cameron",
     "blackox",
-    "nuisance"
+    "nuisance",
+    "roseopen"
   ],
   "events": [
-    [
-      "NOV 13 · 5:00 PM",
-      "All of a Sudden — Virginie Efira Q&A",
-      "https://metrograph.com/film/?vista_film_id=9999005080",
-      "Metrograph members-only preview · Efira with critic Melissa Anderson; consult live member inventory."
-    ],
-    [
-      "NOV 13 · 7:00 PM",
-      "threeASFOUR — Sean Ono Lennon / designers Q&A",
-      "https://filmforum.org/events/event/threeasfour-full-circle-november-13",
-      "Film Forum · sold out; official standby begins 30 minutes before. Saturday and Sunday Q&As remain alternatives."
-    ],
-    [
-      "NOV 13 · 7:00 PM",
-      "Harakiri, I Miss You — Alejandro Castro Arias Q&A",
-      "https://www.roxycinemanewyork.com/upcoming-events/",
-      "Roxy · director with Carlos Valladares; tickets on sale."
-    ],
-    [
-      "NOV 14 · 7:00 PM",
-      "threeASFOUR — filmmaker / subjects Q&A",
-      "https://filmforum.org/events/event/threeasfour-full-circle-november-14",
-      "Film Forum · Sean Ono Lennon, Gabi Asfour, Angela Donhauser and Adi Gil; tickets on sale."
-    ],
-    [
-      "NOV 14 · 9:20 PM",
-      "Enough — filmmaker / subjects Q&A",
-      "https://www.docnyc.net/film/enough/",
-      "DOC NYC at IFC · Kreshnik Jonuzi, Matthew Vigil, Lee Merritt, Blerim Elmazi and Wanda Cooper-Jones."
-    ],
-    [
-      "NOV 15 · 2:00 PM",
-      "Inside Gaza — Hélène Lam Trong Q&A",
-      "https://www.scandinaviahouse.org/events/inside-gaza/",
-      "Scandinavia House · director present; tickets on sale."
-    ],
-    [
-      "NOV 15 · 2:30 PM",
-      "threeASFOUR — filmmaker / subjects Q&A",
-      "https://filmforum.org/film/threeasfour-full-circle",
-      "Film Forum · third guest-bearing option; tickets on sale."
-    ],
-    [
-      "NOV 15 · 5:00 PM",
-      "Gorilla Gorilla — cast / crew Q&A",
-      "https://www.roxycinemanewyork.com/screenings/gorilla-gorilla-qa/",
-      "Roxy · Tij D’oyen, Michael Calciano, Betsey Brown and guests, moderated by Naomi Fry."
-    ],
-    [
-      "NOV 15 · 8:50 PM",
-      "NAZA — DOC NYC rush only",
-      "https://www.docnyc.net/film/naza/",
-      "Village East · official listing marked sold out; use festival rush, no resale."
-    ],
-    [
-      "NOV 16 · 7:00 PM",
-      "The Altruists + The Imitation Game — free Q&A",
-      "https://www.paristheaternyc.com/film/the-altruists-paris",
-      "Paris · Graham Moore and Julia Garner, moderated by Jackson McHenry; free with RSVP."
-    ],
-    [
-      "NOV 17 · 7:00 PM",
-      "Minotaur — Andrey Zvyagintsev conversation",
-      "https://www.moma.org/calendar/film/5953",
-      "MoMA Contenders · director present; consult official inventory / standby."
-    ],
-    [
-      "NOV 17 · 7:00 PM",
-      "Sunshine Express — Q&A",
-      "https://www.bam.org/film/2026/arteeast-sunshine",
-      "BAM / ArteEast · guest details on official listing; tickets on sale."
-    ],
-    [
-      "NOV 17 · 7:30 PM",
-      "Devo: Restorations and Revelations — discussion",
-      "https://www.anthologyfilmarchives.org/film_screenings/calendar",
-      "Anthology · newly restored and rare footage, followed by discussion and Q&A."
-    ],
-    [
-      "NOV 18 · 6:15 PM",
-      "All of a Sudden — Ryūsuke Hamaguchi Q&A",
-      "https://www.filmlinc.org/films/all-of-a-sudden/",
-      "FLC · director present; best rewatch choice because it avoids Thursday’s MoMA/FLC conflict."
-    ],
-    [
-      "NOV 18 · 6:45 PM",
-      "Acting Like Women — filmmakers Q&A",
-      "https://www.docnyc.net/program/?theme%5B%5D=1554",
-      "DOC NYC · Cheri Gaulke, Anne Gauldin and Kristy Tully."
-    ],
-    [
-      "NOV 19 · 6:00 PM",
-      "All of a Sudden — Ryūsuke Hamaguchi conversation",
-      "https://www.moma.org/calendar/events/11809",
-      "MoMA · limited inventory; official standby forms one hour before if sold out."
-    ],
-    [
-      "NOV 19 · 6:00 PM",
-      "Tár — Candide Quartet live performance",
-      "https://www.roxycinemanewyork.com/now-showing/",
-      "Roxy · introduced by Broey Deschanel; Alban Berg String Quartet, Op. 3 performed live."
-    ],
-    [
-      "NOV 19 · 7:00 PM",
-      "All of a Sudden — Ryūsuke Hamaguchi Q&A",
-      "https://www.filmlinc.org/films/all-of-a-sudden/",
-      "FLC · directly conflicts with MoMA’s 6 PM Hamaguchi event; choose one, preferably the seat already held."
-    ],
     [
       "NOV 20 · 3:00 & 6:30 PM",
       "Minotaur — Andrey Zvyagintsev Q&As",
@@ -854,22 +790,94 @@
       "FLC · director after both sessions; tickets on sale."
     ],
     [
+      "NOV 20 · 5:30 & 8:10 PM",
+      "Voyage to Italy — Isabella Rossellini introductions",
+      "https://filmforum.org/events",
+      "Film Forum · two event-bearing screenings of the new 4K restoration."
+    ],
+    [
       "NOV 20 · 6:30 PM",
       "All of a Sudden — Ryūsuke Hamaguchi Q&A",
+      "https://filmforum.org/film/all-of-a-sudden",
+      "Film Forum · direct conflict with Tickets and Rose; choose only if you missed the FLC events."
+    ],
+    [
+      "NOV 20 · 6:20 PM",
+      "Rate It X — Lucy Winer / Paula de Koenigsberg Q&A",
+      "https://www.ifccenter.com/films/rate-it-x/",
+      "IFC · both directors after the new 4K restoration; second Q&A Nov 21 at 6:20 PM."
+    ],
+    [
+      "NOV 20 · 7:00 PM",
+      "Rose — Markus Schleinzer conversation",
+      "https://www.moma.org/calendar/events/11810",
+      "MoMA · limited Contenders inventory; official standby one hour before if sold out."
+    ],
+    [
+      "NOV 20 · 7:00 PM",
+      "Dinner With Friends — Sasha Leigh Henry Q&A",
+      "https://www.roxycinemanewyork.com/events/qa-with-sasha-leigh-henry/",
+      "Roxy · director and producer Tania Thompson; second event Nov 22 at 3 PM."
+    ],
+    [
+      "NOV 20 · 9:40 PM",
+      "Josephine — Gemma Chan extended introduction",
+      "https://www.ifccenter.com/films/josephine/",
+      "IFC · Friday Q&A at 6:50 is sold out; this is the available Friday guest option."
+    ],
+    [
+      "NOV 21 · 4:00 & 6:50 PM",
+      "Josephine — Gemma Chan / Sean Wang Q&As",
+      "https://www.ifccenter.com/films/josephine/",
+      "IFC · Chan with moderator Sean Wang after both screenings; tickets offered on official page."
+    ],
+    [
+      "NOV 21 · 7:20 PM",
+      "Rome, Open City — Ingrid and Isabella Rossellini introduction",
       "https://filmforum.org/events",
-      "Film Forum · co-presented by Filmmaker Magazine; tickets on sale."
+      "Film Forum · one event-bearing presentation inside the retrospective."
     ],
     [
       "NOV 21 · 3:30 PM",
-      "In the Hand of Dante — Julian Schnabel Q&A",
-      "https://www.roxycinemanewyork.com/upcoming-events/",
-      "Roxy · filmmaker present; tickets on sale."
+      "In the Hand of Dante — Julian Schnabel / Willem Dafoe Q&A",
+      "https://www.roxycinemanewyork.com/screenings/in-the-hand-of-dante/",
+      "Roxy · filmmaker with moderator Willem Dafoe; tickets on sale."
     ],
     [
-      "NOV 24",
-      "Possible Love + Heartbeat — 35mm pairing",
+      "NOV 22 · 12:30 PM",
+      "All of a Sudden — Ryūsuke Hamaguchi Q&A",
+      "https://filmforum.org/film/all-of-a-sudden",
+      "Film Forum · the cleanest Hamaguchi option if Friday’s conflicts are unacceptable."
+    ],
+    [
+      "NOV 22 · 11:00 AM",
+      "Little Fugitive — Mary Engel introduction",
+      "https://filmforum.org/events",
+      "Film Forum · daughter of directors Morris Engel and Ruth Orkin introduces."
+    ],
+    [
+      "NOV 23 · 6:30 PM",
+      "Lady Windermere’s Fan — David Weir introduction",
+      "https://filmforum.org/events",
+      "Film Forum · silent Lubitsch in 35mm; author introduction."
+    ],
+    [
+      "NOV 23 · 7:00 PM",
+      "Mean Streets — Mark Binelli / Manuel Gonzales Q&A",
+      "https://www.roxycinemanewyork.com/now-showing/",
+      "Roxy · 35mm followed by book-launch conversation."
+    ],
+    [
+      "NOV 24 · 6:10 PM",
+      "Nelly and Monsieur Arnaud — Emmanuelle Béart conversation",
+      "https://filmforum.org/events",
+      "Film Forum · star present after the film; tickets on sale."
+    ],
+    [
+      "NOV 24 · 6:30 PM",
+      "Possible Love + Heartbeat — 35mm / U.S. premiere",
       "https://www.paristheaternyc.com/film/possible-love-heartbeat-paris",
-      "Paris · monitor official returns; direct Lee Chang-dong focus."
+      "Paris · final event in the Lee Chang-dong retrospective; official page currently offers tickets."
     ],
     [
       "NOV 25 · 9:30 PM",
@@ -878,40 +886,76 @@
       "Roxy · single announced Kiarostami presentation; buy early."
     ],
     [
+      "NOV 26 · 4:45 PM",
+      "The Flowers of St. Francis — Isabella Rossellini introduction",
+      "https://filmforum.org/events",
+      "Film Forum · holiday presentation inside Rossellini 120."
+    ],
+    [
+      "NOV 26 · 7:10 PM",
+      "Europa ’51 — Isabella Rossellini introduction",
+      "https://filmforum.org/events",
+      "Film Forum · second Thanksgiving event; tickets on sale."
+    ],
+    [
+      "NOV 29 · 3:30 PM",
+      "When Caesar Was King — David Margolick / Bruce Goldstein",
+      "https://filmforum.org/events",
+      "Film Forum · post-event conversation; tickets on sale."
+    ],
+    [
+      "DEC 1 · 7:00 PM",
+      "Ghost World — Julie Klausner Blu-ray event",
+      "https://www.roxycinemanewyork.com/upcoming-events/",
+      "Roxy · 35mm screening and release celebration."
+    ],
+    [
       "DEC 3 · 6:00 PM",
       "An Eye for an Eye — Tanaz Eshaghian Q&A",
       "https://www.cinemavillage.com/",
-      "Cinema Village · moderated by Jehane Noujaim; tickets on sale."
+      "Cinema Village · moderated by Jehane Noujaim."
     ],
     [
       "DEC 4 · 7:00 PM",
-      "Daughters of the Dust — Arthur Jafa / Bradford Young",
+      "Daughters of the Dust — Arthur Jafa / Shawn Peters",
       "https://metrograph.com/events/",
-      "Metrograph · post-screening cinematography conversation; tickets on sale."
+      "Metrograph · post-screening cinematography conversation."
     ],
     [
-      "DEC 6 · 1:00 PM",
-      "Desperately Seeking Susan — Susan Seidelman discussion",
+      "DEC 4 · 7:15 PM",
+      "Museum Hours — Jem Cohen Q&A",
+      "https://metrograph.com/events/",
+      "Metrograph · filmmaker present; tickets on sale."
+    ],
+    [
+      "DEC 4 · 7:45 PM",
+      "The Friend’s House Is Here — filmmakers Q&A",
+      "https://filmforum.org/events",
+      "Film Forum · Maryam Ataei and Hossein Keshavarz; second Q&A Dec 5 at 5:30 PM."
+    ],
+    [
+      "DEC 5 · 3:20 PM",
+      "Time Indefinite — Ross McElwee Q&A",
+      "https://metrograph.com/events/",
+      "Metrograph · 35mm and filmmaker conversation."
+    ],
+    [
+      "DEC 11 · 5:00 PM",
+      "Keane — Lodge Kerrigan Q&A",
+      "https://metrograph.com/events/",
+      "Metrograph · director present."
+    ],
+    [
+      "DEC 12 · 4:00 PM",
+      "The Clock — Karina Longworth introduction",
       "https://movingimage.org/events/month/2026-12/",
-      "MoMI · Seidelman with Rachel Syme; tickets on official event page."
+      "MoMI · author and podcast host introduces."
     ],
     [
-      "DEC 6 · 4:00 PM",
-      "The Man Who Shot Liberty Valance — Matías Piñeiro",
-      "https://movingimage.org/events/month/2026-12/",
-      "MoMI · preceded by 3 PM book signing; tickets on sale."
-    ],
-    [
-      "DEC 8 · 6:30 PM",
-      "Gabriel Over the White House — J. Hoberman Q&A",
-      "https://www.filmlinc.org/now-playing/",
-      "FLC · 35mm, followed by conversation and book signing."
-    ],
-    [
-      "DEC 10 · 7:00 PM",
-      "Film Comment Live: Best of 2026",
-      "https://www.filmlinc.org/now-playing/",
-      "FLC · free year-end critics’ poll countdown; guests to be announced."
+      "DEC 14 · 7:00 PM",
+      "Film About a Father Who — Lynne Sachs Q&A",
+      "https://www.roxycinemanewyork.com/upcoming-events/",
+      "Roxy · filmmaker present; second Q&A Dec 17 at 4:30 PM."
     ]
   ]
 }
