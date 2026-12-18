@@ -445,15 +445,15 @@
       "director": "Andrei Tarkovsky",
       "type": "Metaphysical science fiction",
       "venue": "Metrograph",
-      "when": "Sun Dec 6 · 9:00 PM",
+      "when": "Sat Dec 19 · 10 PM",
       "format": "DCP · 163 min",
-      "event": "Additional dates Dec 11 and 19",
+      "event": "Late repertory screening",
       "tags": [
         "SPECIAL FOCUS",
         "ANDREI TARKOVSKY",
         "LATE SHOW"
       ],
-      "text": "The Zone remains one of cinema’s great spaces for thought, faith and disappointed desire. Sunday is viable after the afternoon events, but the Dec 11 matinee is easier if a three-hour late show would blunt the experience.",
+      "text": "Tarkovsky takes three men into a landscape where their reasons for going matter more than the destination. The 10 PM start makes it a commitment, but the sound and pacing reward the theater.",
       "href": "https://metrograph.com/film/?vista_film_id=9999001012",
       "image": "/chrisfilmguide/images/week18/stalker.webp"
     },
@@ -518,19 +518,19 @@
     "lagradiva": {
       "title": "La Gradiva",
       "year": "2026",
-      "region": "France",
+      "region": "France / Italy",
       "director": "Marine Atlan",
       "type": "Psychological drama",
       "venue": "IFC Center",
-      "when": "Sold-out sneak Wed Dec 16 · 6:30 PM; opens Fri Dec 18",
-      "format": "DCP",
-      "event": "Dec 16 Q&A sold out; Dec 18 intro and Dec 19 Q&A / intro on sale",
+      "when": "Fri Dec 18 · 6 PM intro; Sat Dec 19 · 6 PM Q&A, 9:15 PM intro",
+      "format": "DCP · 145 min",
+      "event": "Marine Atlan in person; buy links for Fri and Sat 6 PM",
       "tags": [
         "CANNES 2026",
         "DIRECTOR Q&A",
         "ADVANCE TICKET ALERT"
       ],
-      "text": "The Dec 16 sneak preview is the correct ticket to prioritize because Marine Atlan joins for a full Q&A. The opening-weekend sessions provide two fallback guest formats.",
+      "text": "A school trip to Pompeii puts teenage desire against bodies frozen in time. Saturday’s Q&A gives Atlan room to discuss how she filmed that tension; Friday’s introduction is the better fallback.",
       "href": "https://www.ifccenter.com/films/la-gradiva/",
       "image": "/chrisfilmguide/images/week13/lagradiva.webp"
     },
@@ -752,525 +752,274 @@
       "director": "Lukas Dhont",
       "type": "World War I romance / theater drama",
       "venue": "IFC Center",
-      "when": "Sneak preview Thu Dec 17 · 6:15 & 9:15 PM; opens Fri Dec 25",
+      "when": "Opens Fri Dec 25 · 12:50, 3:45, 6:40 & 9:35 PM",
       "format": "DCP · 120 min · MUBI",
-      "event": "6:15 PM Q&A; 9:15 PM extended introduction with Lukas Dhont",
+      "event": "Opening-day tickets listed; Dec 17 guest preview has passed",
       "tags": [
         "MUBI",
         "DIRECTOR Q&A",
         "CANNES 2026 COMPETITION"
       ],
-      "text": "Dhont sets queer intimacy and theatrical performance against the machinery of the First World War. The Dec 17 sneak preview is the meaningful ticket: choose 6:15 for the full filmmaker conversation, with 9:15 as the extended-introduction fallback.",
+      "text": "Lukas Dhont looks at intimacy and performance under the pressures of war. The theater troupe gives the characters a temporary place to step outside military life.",
       "href": "https://www.ifccenter.com/films/coward/",
       "image": "/chrisfilmguide/images/week18/coward.webp"
+    },
+    "he": {
+      "title": "The Day He Arrives / 북촌방향",
+      "year": "2011",
+      "region": "South Korea",
+      "director": "Hong Sangsoo",
+      "type": "Repertory drama",
+      "venue": "Metrograph",
+      "when": "Sun Dec 20 · 3:30 PM",
+      "format": "35mm · 90 min",
+      "event": "One listed print screening",
+      "tags": [
+        "SPECIAL FOCUS",
+        "35MM"
+      ],
+      "text": "Hong rearranges a filmmaker’s return to Seoul into evenings that almost repeat. See it on film and stay for The Day She Returns at 5:30 PM to compare how Hong’s repetitions have changed.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999005152",
+      "image": "https://kobis.or.kr/upload/up_img/2011/09/mov_81F044_20110906170053_2.jpg"
+    },
+    "she": {
+      "title": "The Day She Returns / 그날 그녀가 돌아온다",
+      "year": "2026",
+      "region": "South Korea",
+      "director": "Hong Sangsoo",
+      "type": "Drama",
+      "venue": "Metrograph",
+      "when": "Dec 18 · 8 PM; 19 · 6:45 PM; 20 · 5:30 PM; 21 · 6:15 PM; 22 · 8:45 PM; 23 · 5:45 PM",
+      "format": "DCP · 84 min",
+      "event": "NYC theatrical premiere engagement; no guest announced",
+      "tags": [
+        "SPECIAL FOCUS",
+        "CINEMA GUILD"
+      ],
+      "text": "Song Sunmi’s actress repeats variations of her own story in interviews, making tiny shifts in timing carry the drama. Since you saw it at NYFF, Sunday earns its place as the second half of the 35mm pairing.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999005144",
+      "image": "https://images.mubicdn.net/images/artworks/949666/cache-949666-1773381209/images-original.png"
+    },
+    "mountain": {
+      "title": "To Hold a Mountain",
+      "year": "2026",
+      "region": "Montenegro / Serbia / France / Slovenia / Croatia",
+      "director": "Biljana Tutorov & Petar Glomazić",
+      "type": "Observational documentary",
+      "venue": "Film Forum",
+      "when": "Fri Dec 18 · 7:50 PM; Sat Dec 19 · 5:30 PM",
+      "format": "105 min",
+      "event": "Friday filmmaker Q&A; Saturday filmmaker introduction; ticket links listed",
+      "tags": [
+        "SUNDANCE 2026 · WORLD CINEMA DOCUMENTARY COMPETITION",
+        "GRAND JURY PRIZE"
+      ],
+      "text": "Seven years of filming let the story of a mother and daughter emerge through the work of tending their mountain pasture. Friday’s conversation is the better occasion to ask how the directors built that relationship and shaped the footage.",
+      "href": "https://filmforum.org/film/to-hold-a-mountain",
+      "image": "https://npr.brightspotcdn.com/52/36/91a5986a4d7f9f6ee8497d4381f2/31r9eyk00to-hold-a-mountain-still-1.jpg"
     }
   },
   "top": [
-    "poetry",
-    "friend",
-    "nuisance"
+    "he",
+    "mountain",
+    "lagradiva"
   ],
   "picks": [
-    "poetry",
-    "friend",
-    "nuisance",
-    "tickets",
-    "sacrifice",
-    "daughters",
-    "museum",
-    "time",
-    "blackox",
-    "fjord",
-    "yousee",
-    "rains",
-    "anna",
-    "salo"
+    "he",
+    "mountain",
+    "lagradiva",
+    "she",
+    "stalker"
   ],
   "sections": [
     [
       "special",
       "01 / 🎯 SPECIAL FOCUS",
-      "Lee, Kiarostami, Tarkovsky and Hamaguchi",
+      "Hong Sangsoo and Tarkovsky",
       [
-        "poetry",
-        "tickets",
-        "sacrifice",
-        "stalker",
-        "allofsudden"
+        "he",
+        "she",
+        "stalker"
       ]
     ],
     [
       "asian",
       "02 / 🌏 ASIAN CINEMA",
-      "East and West Asian cinema",
+      "East Asian spotlight",
       [
-        "poetry",
-        "friend",
-        "blackox",
-        "suzhou",
-        "tickets"
+        "she"
       ]
     ],
     [
       "festival",
       "04 / 🏆 FESTIVAL",
-      "Recent priority-festival selections screening in NYC",
+      "Festival discoveries",
       [
-        "friendfestival",
-        "nuisance",
-        "fjord",
-        "allofsudden",
-        "father"
+        "mountain"
       ]
     ],
     [
       "classics",
       "03 / 🎞 ALL-TIME CLASSICS",
-      "Prints, restorations and radical canon",
+      "Repertory on the big screen",
       [
-        "sacrifice",
-        "tickets",
-        "anna",
-        "salo"
+        "stalker"
       ]
     ],
     [
       "new",
       "05 / 🆕 NEW HITS",
-      "Current independent and international releases",
+      "New NYC engagements",
       [
-        "friend",
-        "nuisance",
-        "yousee",
-        "blackox",
-        "fjord"
+        "she"
       ]
     ],
     [
       "worth",
       "06 / ⭐ WORTH SEEING",
-      "Nonfiction form and filmmaker conversations",
+      "Filmmaker conversations",
       [
-        "daughters",
-        "museum",
-        "time"
+        "lagradiva"
       ]
     ],
     [
       "noteworthy",
       "07 / 🎥 OTHER NOTEWORTHY SCREENINGS",
-      "Strong alternatives with a distinct reason to go",
+      "Documentary discoveries",
       [
-        "rains",
-        "suzhou",
-        "blackox"
+        "mountain"
       ]
     ]
   ],
   "schedule": [
     [
       {
-        "venue": "Roxy Cinema",
-        "title": "Our Hero, Balthazar — Oscar Boyson / Jaeden Martell Q&A",
+        "venue": "Film Forum",
+        "title": "Accident",
         "times": [
-          "7:00 PM"
+          "12:30 PM",
+          "2:45 PM",
+          "5:10 PM",
+          "7:30 PM"
         ],
-        "href": "https://www.roxycinemanewyork.com/events/qa-with-oscar-boyson-and-jaeden-martell/"
+        "href": "https://filmforum.org/film/accident-2026"
+      }
+    ],
+    [
+      {
+        "venue": "Film Forum",
+        "title": "Accident — Foster Hirsch introduction",
+        "times": [
+          "7:30 PM"
+        ],
+        "href": "https://filmforum.org/film/accident-2026"
       },
       {
-        "venue": "MoMA",
-        "title": "Fatherland — Paweł Pawlikowski conversation",
+        "venue": "Metrograph",
+        "title": "Metropolitan",
         "times": [
-          "7:00 PM"
+          "4:45 PM"
         ],
-        "href": "https://www.moma.org/calendar/events/11855"
-      },
+        "href": "https://metrograph.com/film/?vista_film_id=9999004611"
+      }
+    ],
+    [
       {
-        "venue": "Quad Cinema",
-        "title": "Jane Elliott Against the World — Zoom Q&A",
+        "venue": "Roxy",
+        "title": "Persepolis — 35mm",
+        "times": [
+          "3 PM"
+        ],
+        "href": "https://www.roxycinemanewyork.com/screenings/cinema-tehran-presents-persepolis-35mm/"
+      }
+    ],
+    [
+      {
+        "venue": "Film Forum",
+        "title": "Madame DuBarry",
+        "times": [
+          "6 PM"
+        ],
+        "href": "https://filmforum.org/film/madame-dubarry-silent-lubitsch"
+      }
+    ],
+    [
+      {
+        "venue": "Roxy",
+        "title": "Amadeus — 4K restoration",
+        "times": [
+          "6 PM"
+        ],
+        "href": "https://www.roxycinemanewyork.com/screenings/amadeus-4k/"
+      }
+    ],
+    [
+      {
+        "venue": "Roxy",
+        "title": "Persepolis — 35mm",
+        "times": [
+          "7 PM"
+        ],
+        "href": "https://www.roxycinemanewyork.com/screenings/cinema-tehran-presents-persepolis-35mm/"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Carol — 35mm",
         "times": [
           "7:15 PM"
         ],
-        "href": "https://quadcinema.com/film/jane-elliot-against-the-world/"
-      },
-      {
-        "venue": "IFC Center",
-        "title": "It’s a Wonderful Life — 35mm",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://www.ifccenter.com/films/its-a-wonderful-life/"
-      }
-    ],
-    [
-      {
-        "venue": "Metrograph",
-        "title": "Kaili Blues",
-        "times": [
-          "11:15 AM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999000148"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Blue + Chinese Series — 35mm",
-        "times": [
-          "1:30 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005118"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Day Night Day Night — 35mm / Q&A",
-        "times": [
-          "6:00 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005122"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Remake — Ross McElwee intro",
-        "times": [
-          "6:10 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005123"
-      },
-      {
-        "venue": "MoMA",
-        "title": "Coyote vs. Acme — Dave Green / Will Forte / Chris DeFaria",
-        "times": [
-          "2:00 PM"
-        ],
-        "href": "https://www.moma.org/calendar/film/5953"
-      }
-    ],
-    [
-      {
-        "venue": "Metrograph",
-        "title": "Nayak (The Hero) — 35mm / Genevieve Yue intro",
-        "times": [
-          "1:45 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005125"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Leviathan — Lucien Castaing-Taylor Q&A",
-        "times": [
-          "4:15 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999003402"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Still Life + Train-Trains #2 — intro",
-        "times": [
-          "4:20 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005126"
-      },
-      {
-        "venue": "MoMI",
-        "title": "Pinball — Naveen Chaubal / Bryn Silverman",
-        "times": [
-          "3:00 PM"
-        ],
-        "href": "https://movingimage.org/event/pinball/"
-      },
-      {
-        "venue": "MoMI",
-        "title": "The Man Who Shot Liberty Valance — Matías Piñeiro",
-        "times": [
-          "4:00 PM"
-        ],
-        "href": "https://movingimage.org/event/the-man-who-shot-liberty-valance/"
-      }
-    ],
-    [
-      {
-        "venue": "Metrograph",
-        "title": "Members Only: Filipiñana — Rafael Manuel conversation",
-        "times": [
-          "6:30 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005158"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Ana and the Wolves — 35mm",
-        "times": [
-          "6:50 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005064"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Memento — 35mm",
-        "times": [
-          "9:15 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999005093"
-      },
-      {
-        "venue": "IFC Center",
-        "title": "Hundreds of Beavers — Jon Truei in person",
-        "times": [
-          "9:15 PM"
-        ],
-        "href": "https://www.ifccenter.com/films/hundreds-of-beavers/"
-      }
-    ],
-    [
-      {
-        "venue": "MoMA",
-        "title": "The Further Mis-Adventures of Cliff Booth",
-        "times": [
-          "7:00 PM"
-        ],
-        "href": "https://www.moma.org/calendar/film/5953"
-      }
-    ],
-    [
-      {
-        "venue": "Metrograph",
-        "title": "The Ascent",
-        "times": [
-          "5:00 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999003425"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Taxi Driver — 4K",
-        "times": [
-          "9:30 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999000036"
-      },
-      {
-        "venue": "IFC Center",
-        "title": "Union Town — Barbara Kopple / subjects Q&A",
-        "times": [
-          "6:40 PM"
-        ],
-        "href": "https://www.ifccenter.com/films/union-town/"
-      },
-      {
-        "venue": "MoMA",
-        "title": "Left Bank, Right Bank shorts — Laurence Braunberger intro",
-        "times": [
-          "6:30 PM"
-        ],
-        "href": "https://www.moma.org/calendar/?date=2026-12-09&happening_filter=Film"
-      }
-    ],
-    [
-      {
-        "venue": "Metrograph",
-        "title": "Rashomon",
-        "times": [
-          "5:20 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999000358"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Tetsuo: The Iron Man",
-        "times": [
-          "8:45 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999000929"
-      },
-      {
-        "venue": "Metrograph",
-        "title": "Lost Highway — 4K",
-        "times": [
-          "9:45 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999001208"
-      },
-      {
-        "venue": "IFC Center",
-        "title": "Union Town — Barbara Kopple / subjects Q&A",
-        "times": [
-          "6:40 PM"
-        ],
-        "href": "https://www.ifccenter.com/films/union-town/"
-      },
-      {
-        "venue": "IFC Center",
-        "title": "NAZA — Yuval Abraham / Rachel Szor Q&A",
-        "times": [
-          "7:05 PM"
-        ],
-        "href": "https://www.ifccenter.com/films/naza/"
+        "href": "https://metrograph.com/film/?vista_film_id=9999000056"
       }
     ]
   ],
   "soon": [
-    "rose",
-    "coward",
-    "stalker"
+    "coward"
   ],
-  "releases": [
-    "lagradiva"
-  ],
+  "releases": [],
   "events": [
     [
-      "DEC 4 · 6:30 PM",
-      "Black Ox — Tsuta Tetsuichirô conversation",
-      "https://www.moma.org/calendar/events/11937",
-      "MoMA · director conversation after the film; tickets subject to MoMA availability."
-    ],
-    [
-      "DEC 4 · 7:00 PM",
-      "Daughters of the Dust — Arthur Jafa / Shawn Peters",
-      "https://metrograph.com/film/?vista_film_id=9999005112",
-      "Metrograph · post-screening cinematography conversation. Tickets on sale."
-    ],
-    [
-      "DEC 4 · 7:00 PM",
-      "Fatherland — Paweł Pawlikowski conversation",
-      "https://www.moma.org/calendar/events/11855",
-      "MoMA · limited Contenders ticketing; standby line begins one hour before if sold out."
-    ],
-    [
-      "DEC 4 · 7:15 PM",
-      "Museum Hours — Jem Cohen Q&A",
-      "https://metrograph.com/film/?vista_film_id=9999005115",
-      "Metrograph · moderated by Ryan Krivoshey. Tickets on sale."
-    ],
-    [
-      "DEC 4 · 7:45 PM",
-      "The Friend’s House Is Here — filmmaker Q&A",
-      "https://filmforum.org/film/the-friends-house-is-here",
-      "Film Forum · Maryam Ataei and Hossein Keshavarz; second Q&A Dec 5 at 5:30 PM. Tickets on sale."
-    ],
-    [
-      "DEC 5 · 3:20 PM",
-      "Time Indefinite — Ross McElwee Q&A",
-      "https://metrograph.com/film/?vista_film_id=9999005121",
-      "Metrograph · 35mm and filmmaker conversation. Tickets on sale."
-    ],
-    [
-      "DEC 5 · 5:00 PM",
-      "Rains Over Babel — Gala del Sol / Celina Biurrun",
-      "https://movingimage.org/event/rains-over-babel/",
-      "MoMI · moderated by Michelladonna. Tickets on sale."
-    ],
-    [
-      "DEC 5 · 6:00 PM",
-      "Day Night Day Night — Loktev / Taylor / Colón",
-      "https://metrograph.com/film/?vista_film_id=9999005122",
-      "Metrograph · 35mm; moderated by Joseph Krings, ACE. Tickets on sale."
-    ],
-    [
-      "DEC 5 · 6:10 PM",
-      "Remake — Ross McElwee introduction",
-      "https://metrograph.com/film/?vista_film_id=9999005123",
-      "Metrograph · filmmaker introduction. Tickets on sale."
-    ],
-    [
-      "DEC 5 · 6:30 PM",
-      "Nuisance Bear — both directors Q&A",
-      "https://www.ifccenter.com/films/nuisance-bear/",
-      "IFC Center · Gabriela Osio Vanden and Jack Weisman; second Q&A Dec 6 at 1:15 PM with Weisman. Tickets on sale."
-    ],
-    [
-      "DEC 6 · 1:45 PM",
-      "Nayak — Genevieve Yue introduction",
-      "https://metrograph.com/film/?vista_film_id=9999005125",
-      "Metrograph · one 35mm screening. Tickets on sale."
-    ],
-    [
-      "DEC 6 · 3:00 PM",
-      "Pinball — Naveen Chaubal / Bryn Silverman",
-      "https://movingimage.org/event/pinball/",
-      "MoMI · director and producer in person. Tickets on sale."
-    ],
-    [
-      "DEC 6 · 4:00 PM",
-      "The Man Who Shot Liberty Valance — Matías Piñeiro",
-      "https://movingimage.org/event/the-man-who-shot-liberty-valance/",
-      "MoMI · filmmaker in person; book signing at 3:00 PM. Tickets on sale."
-    ],
-    [
-      "DEC 6 · 4:15 PM",
-      "Leviathan — Lucien Castaing-Taylor Q&A",
-      "https://metrograph.com/film/?vista_film_id=9999003402",
-      "Metrograph · moderated by Ryan Krivoshey. Tickets on sale."
-    ],
-    [
-      "DEC 6 · 8:30 PM",
-      "Concessions — Mas Bouzidi and cast Q&A",
-      "https://www.roxycinemanewyork.com/screenings/concessions-35mm-qa/",
-      "Roxy · writer-director Mas Bouzidi with Rob Riordan, Jonathan Lorenzo Price and Lana Rockwell. Tickets on sale."
-    ],
-    [
-      "DEC 7 · 6:30 PM",
-      "Filipiñana — Rafael Manuel conversation",
-      "https://metrograph.com/film/?vista_film_id=9999005158",
-      "Metrograph members-only screening; writer-director present."
-    ],
-    [
-      "DEC 7 · 9:15 PM",
-      "Hundreds of Beavers — Jon Truei in person",
-      "https://www.ifccenter.com/films/hundreds-of-beavers/",
-      "IFC Center · actor and fight coordinator at holiday screening. Tickets on sale."
-    ],
-    [
-      "DEC 9–10 · 6:40 PM",
-      "Union Town — Barbara Kopple / subjects Q&As",
-      "https://www.ifccenter.com/films/union-town/",
-      "IFC Center · director and film subjects at both listed sessions. Tickets on sale."
-    ],
-    [
-      "DEC 10 · 7:05 PM",
-      "NAZA — Yuval Abraham / Rachel Szor Q&A",
-      "https://www.ifccenter.com/films/naza/",
-      "IFC Center · Yuval Abraham and Rachel Szor, moderated by Laura Poitras. Tickets on sale."
-    ],
-    [
-      "DEC 11 · 5:00 PM",
-      "Keane — Lodge Kerrigan Q&A",
-      "https://metrograph.com/film/9999005114-keane/",
-      "Metrograph · moderated by Ryan Krivoshey. Tickets on sale."
-    ],
-    [
-      "DEC 12 · 6:45 PM",
-      "Andrew Norman Wilson: Sound Works — filmmaker in person",
-      "https://metrograph.com/film/9999005136-andrew-norman-wilson-sound-works/",
-      "Metrograph · special presentation with Andrew Norman Wilson. Tickets on sale."
-    ],
-    [
-      "DEC 14 · 7:00 PM",
-      "Film About a Father Who — Lynne Sachs Q&A",
-      "https://www.roxycinemanewyork.com/screenings/film-about-a-father-who-qa/",
-      "Roxy · Dec 14 moderated by Phillip Lopate; Dec 17 moderated by Jem Cohen. Tickets on sale."
-    ],
-    [
-      "DEC 16 · 6:30 PM",
-      "La Gradiva — Marine Atlan Q&A",
+      "DEC 18 · 6 PM",
+      "La Gradiva — extended introduction",
       "https://www.ifccenter.com/films/la-gradiva/",
-      "IFC Center · Dec 16 Q&A sold out; Dec 18 extended intro and Dec 19 Q&A / extended intro with Marine Atlan are on sale."
+      "IFC Center · Marine Atlan. Tickets listed."
     ],
     [
-      "DEC 16 & 18 · 7:50 PM",
-      "To Hold a Mountain — filmmaker Q&As",
+      "DEC 18 · 7:50 PM",
+      "To Hold a Mountain — Q&A",
       "https://filmforum.org/film/to-hold-a-mountain",
-      "Film Forum · Biljana Tutorov and Petar Glomazić. Tickets on sale."
-    ],
-    [
-      "DEC 17 · 6:15 & 9:15 PM",
-      "Coward — Lukas Dhont Q&A / extended intro",
-      "https://www.ifccenter.com/films/coward/",
-      "IFC Center · Q&A after 6:15; extended introduction at 9:15. Tickets on sale."
+      "Film Forum · Biljana Tutorov and Petar Glomazić; co-presented by Chicken & Egg Films. Tickets listed."
     ],
     [
       "DEC 19 · 4:45 PM",
-      "Metropolitan — special guests Q&A",
-      "https://metrograph.com/film/9999004611-metropolitan/",
-      "Metrograph · guest list not yet published on the official page. Tickets on sale."
+      "Metropolitan — cast Q&A",
+      "https://metrograph.com/film/?vista_film_id=9999004611",
+      "Metrograph · Allison Rutledge-Parisi, Isabel Gillies, Will Kempe and Dylan Hundley; moderator David Schwartz."
+    ],
+    [
+      "DEC 19 · 5:30 PM",
+      "To Hold a Mountain — introduction",
+      "https://filmforum.org/film/to-hold-a-mountain",
+      "Film Forum · Biljana Tutorov and Petar Glomazić; co-presented by Sakhi For South Asian Survivors."
+    ],
+    [
+      "DEC 19 · 6 PM",
+      "La Gradiva — director Q&A",
+      "https://www.ifccenter.com/films/la-gradiva/",
+      "IFC Center · Marine Atlan. Tickets listed."
+    ],
+    [
+      "DEC 19 · 7:30 PM",
+      "Accident — introduction",
+      "https://filmforum.org/film/accident-2026",
+      "Film Forum · Joseph Losey biographer Foster Hirsch. Tickets listed."
+    ],
+    [
+      "DEC 19 · 9:15 PM",
+      "La Gradiva — extended introduction",
+      "https://www.ifccenter.com/films/la-gradiva/",
+      "IFC Center · Marine Atlan; check availability."
     ]
   ]
 }

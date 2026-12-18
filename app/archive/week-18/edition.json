@@ -1,0 +1,1276 @@
+{
+  "films": {
+    "sacrifice": {
+      "title": "The Sacrifice / Offret",
+      "year": "1986",
+      "region": "Sweden / France / United Kingdom",
+      "director": "Andrei Tarkovsky",
+      "type": "Spiritual apocalypse drama",
+      "venue": "Metrograph",
+      "when": "Fri Dec 4 · 1:30 PM; Thu Dec 10 · 6:45 PM",
+      "format": "35mm · 149 min",
+      "event": "Two print screenings; tickets on sale",
+      "tags": [
+        "SPECIAL FOCUS",
+        "ANDREI TARKOVSKY",
+        "35MM"
+      ],
+      "text": "Tarkovsky’s final film remains the week’s strongest print presentation, turning nuclear dread into an argument about faith, art and sacrifice. Thursday is the clean choice if Friday’s packed guest calendar makes the afternoon impossible.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999000855",
+      "image": "/chrisfilmguide/images/week17/sacrifice.webp"
+    },
+    "goodbye": {
+      "title": "Goodbye, Dragon Inn / 不散",
+      "year": "2003",
+      "region": "Taiwan",
+      "director": "Tsai Ming-liang",
+      "type": "Minimalist cinema elegy",
+      "venue": "Metrograph",
+      "when": "Sat Nov 28 · 11:15 AM",
+      "format": "DCP · 82 min",
+      "event": "One listed screening; tickets on sale",
+      "tags": [
+        "#2 TOP PICK",
+        "SPECIAL FOCUS",
+        "TSAI MING-LIANG",
+        "ONE SHOW"
+      ],
+      "text": "Tsai’s near-wordless farewell to a Taipei movie palace is both ghost story and precise anatomy of communal viewing. The single morning screening opens a remarkable same-day path through Apichatpong-produced nonfiction and Hou Hsiao-hsien.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999000006",
+      "image": "/chrisfilmguide/images/week17/goodbye.webp"
+    },
+    "blackox": {
+      "title": "Black Ox / 黒の牛",
+      "year": "2024",
+      "region": "Japan / Taiwan / United States",
+      "director": "Tsuta Tetsuichirô",
+      "type": "Zen agrarian drama",
+      "venue": "MoMA",
+      "when": "Fri Dec 4 · 6:30 PM; Sat 6:30 PM; Sun 4:30 PM; Mon/Tue 4:00 PM",
+      "format": "DCP · 114 min; shot on 35mm and 70mm",
+      "event": "Fri conversation with Tsuta Tetsuichirô",
+      "tags": [
+        "ASIAN CINEMA",
+        "LEE KANG-SHENG",
+        "DIRECTOR CONVERSATION"
+      ],
+      "text": "Lee Kang-sheng’s wordless performance anchors a meditation on labor, land and modernization. If you missed the opening, Friday’s second director conversation is the upgrade; the later shows preserve flexibility.",
+      "href": "https://www.moma.org/calendar/events/11937",
+      "image": "/chrisfilmguide/images/week15/blackox.webp"
+    },
+    "mambo": {
+      "title": "Millennium Mambo / 千禧曼波",
+      "year": "2001",
+      "region": "Taiwan / France",
+      "director": "Hou Hsiao-hsien",
+      "type": "Urban youth trance",
+      "venue": "Metrograph",
+      "when": "Sat Nov 28 · 11:00 PM",
+      "format": "DCP · 107 min",
+      "event": "One weekly screening; tickets on sale",
+      "tags": [
+        "SPECIAL FOCUS",
+        "HOU HSIAO-HSIEN",
+        "ONE SHOW",
+        "LATE SHOW"
+      ],
+      "text": "Hou and Mark Lee Ping-bing turn Taipei nightlife into a blue-neon memory already narrated from the future. The late single show is an excellent closer to Metrograph’s Tsai–Apichatpong–Hou Saturday, but its 11 PM start makes it less accessible than the Black Ox event.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999001804",
+      "image": "/chrisfilmguide/images/week17/mambo.webp"
+    },
+    "green": {
+      "title": "The Flavor of Green Tea Over Rice / お茶漬の味",
+      "year": "1952",
+      "region": "Japan",
+      "director": "Yasujirō Ozu",
+      "type": "Domestic comedy-drama",
+      "venue": "Metrograph",
+      "when": "Mon Nov 30 · 4:50 PM",
+      "format": "35mm · 116 min",
+      "event": "One listed screening; tickets on sale",
+      "tags": [
+        "YASUJIRŌ OZU",
+        "35MM",
+        "ALL-TIME CLASSIC"
+      ],
+      "text": "Ozu’s portrait of a marriage quietly recalibrates intimacy through routine, food and class friction. The 35mm presentation is exactly the kind of canonical Asian screening that should sit above the catch-all calendar.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999003990",
+      "image": "/chrisfilmguide/images/week17/green.webp"
+    },
+    "railway": {
+      "title": "Railway Sleepers + A Child Already Knows",
+      "year": "2017 / 2024",
+      "region": "Thailand / Hong Kong",
+      "director": "Sompot Chidgasornpongse & Tiffany Sia",
+      "type": "Observational documentary + archival short",
+      "venue": "Metrograph",
+      "when": "Sat Nov 28 · 3:30 PM",
+      "format": "DCP · 135 min total",
+      "event": "One listed screening; tickets on sale",
+      "tags": [
+        "APICHATPONG-PRODUCED",
+        "ASIAN CINEMA",
+        "EXPERIMENTAL DOCUMENTARY"
+      ],
+      "text": "Apichatpong Weerasethakul produced Sompot’s eight-year portrait of Thailand’s rail system, shaped into one 48-hour journey; Tiffany Sia’s short reframes family migration through Mao-era cartoons. Together they offer the week’s strongest bridge between Asian cinema, nonfiction construction and unstable historical memory.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999005106",
+      "image": "/chrisfilmguide/images/week17/railway.webp"
+    },
+    "bitter": {
+      "title": "Bitter Christmas / Amarga Navidad",
+      "year": "2026",
+      "region": "Spain",
+      "director": "Pedro Almodóvar",
+      "type": "Metacinematic melodrama",
+      "venue": "Film at Lincoln Center",
+      "when": "Nov 27–Dec 3 · daily 1:00, 3:30, 6:15 & 8:30 PM (Thu schedule on listing)",
+      "format": "DCP · 111 min",
+      "event": "Open-captioned Fri/Sat 8:30 and Tue 6:15; tickets on sale",
+      "tags": [
+        "ARTISTS’ ETHICS",
+        "FICTION / REALITY",
+        "NYFF64 MAIN SLATE"
+      ],
+      "text": "Almodóvar builds a story about an actress writing from other people’s lives inside another filmmaker’s act of appropriation. Its question—when does artistic transformation become vampiric?—is an exceptionally close match for your interest in truth, fabrication and the ethics of authorship.",
+      "href": "https://www.filmlinc.org/films/bitter-christmas/",
+      "image": "/chrisfilmguide/images/week15/bitter.webp"
+    },
+    "fin": {
+      "title": "The Fin / 물고기",
+      "year": "2025",
+      "region": "South Korea",
+      "director": "Park Syeyoung",
+      "type": "Dystopian science fiction",
+      "venue": "Roxy Cinema",
+      "when": "Fri Nov 27 · 7:00 PM; Sun Nov 29 · event screening listed",
+      "format": "DCP · 85 min",
+      "event": "Post-screening Q&As with Park Syeyoung",
+      "tags": [
+        "ASIAN CINEMA",
+        "DIRECTOR Q&A",
+        "RARE SCREENING"
+      ],
+      "text": "Park’s mud-caked future imagines mutated people reduced to a stigmatized labor caste and a civil servant beginning to doubt the regime. The filmmaker Q&As turn a small Korean genre discovery into one of the week’s best guest-bearing alternatives.",
+      "href": "https://www.roxycinemanewyork.com/screenings/the-fin-qa/",
+      "image": "/chrisfilmguide/images/week17/fin.webp"
+    },
+    "everytime": {
+      "title": "Everytime",
+      "year": "2026",
+      "region": "Austria / Germany",
+      "director": "Sandra Wollner",
+      "type": "Temporal family drama",
+      "venue": "IFC Center",
+      "when": "Tue Dec 1 · 6:30 PM",
+      "format": "DCP · 119 min",
+      "event": "Sneak preview + Q&A with Sandra Wollner",
+      "tags": [
+        "CANNES 2026 · UN CERTAIN REGARD AWARD",
+        "DIRECTOR Q&A",
+        "FESTIVAL PRIORITY"
+      ],
+      "text": "Wollner collapses a family’s past, present and possible future during a trip to Tenerife. This is the actionable festival session: a single sneak preview with the director, months before the regular February 2027 engagement.",
+      "href": "https://www.ifccenter.com/films/everytime/",
+      "image": "/chrisfilmguide/images/week13/everytime.webp"
+    },
+    "fox": {
+      "title": "A Fox Under a Pink Moon",
+      "year": "2026",
+      "region": "Iran / Afghanistan / Austria",
+      "director": "Mehrdad Oskouei & Soraya Akhlaghi",
+      "type": "Collaborative self-portrait documentary",
+      "venue": "IFC Center",
+      "when": "Wed Dec 2 · 7:00 PM",
+      "format": "DCP · 77 min",
+      "event": "Opening-night screening; tickets on sale",
+      "tags": [
+        "IRANIAN / AFGHAN CINEMA",
+        "DOCUMENTARY ETHICS",
+        "SELF-PORTRAIT"
+      ],
+      "text": "A teenage Afghan artist films her own attempts to escape Iran, while Oskouei helps shape the material into a feature. The collaboration raises the right questions about agency, danger and who controls a documentary image; its 7 PM start conflicts with Black Ox at 6:30.",
+      "href": "https://www.ifccenter.com/films/a-fox-under-a-pink-moon/",
+      "image": "/chrisfilmguide/images/week17/fox.webp"
+    },
+    "josephine": {
+      "title": "Josephine",
+      "year": "2026",
+      "region": "United States",
+      "director": "Beth de Araújo",
+      "type": "Childhood trauma drama",
+      "venue": "IFC Center",
+      "when": "Nov 27–Dec 3 · Fri 1:10, 4:00, 6:50 & 9:25; daily sessions on official page",
+      "format": "DCP · 119 min",
+      "event": "Regular run; MUBI GO selection Nov 27–Dec 3",
+      "tags": [
+        "MUBI GO",
+        "SUNDANCE 2026 · U.S. DRAMATIC COMPETITION",
+        "GRAND JURY + AUDIENCE AWARDS"
+      ],
+      "text": "Sundance’s double winner follows a child after witnessing violence and the adults who cannot restore her sense of safety. It is a worthwhile MUBI GO redemption if unseen, but the week’s one-off direct-focus films and guest sessions deserve the scarce calendar slots.",
+      "href": "https://www.ifccenter.com/films/josephine/",
+      "image": "/chrisfilmguide/images/week16/josephine.webp"
+    },
+    "allofsudden": {
+      "title": "All of a Sudden / Soudain",
+      "year": "2026",
+      "region": "France / Japan / Germany / Belgium",
+      "director": "Ryūsuke Hamaguchi",
+      "type": "Humanist drama",
+      "venue": "Film at Lincoln Center / Film Forum",
+      "when": "Dec 4–10 · multiple daily screenings",
+      "format": "DCP · 196 min · NEON",
+      "event": "Regular run; no new guest announced",
+      "tags": [
+        "SPECIAL FOCUS",
+        "CANNES 2026 COMPETITION",
+        "BEST ACTRESS"
+      ],
+      "text": "The regular run remains useful for anyone who missed NYFF, but you have already seen it and the week offers stronger event upgrades. Keep it as a flexible companion recommendation rather than a scarce slot.",
+      "href": "https://www.filmlinc.org/now-playing/?filters=true&tab=films",
+      "image": "/chrisfilmguide/images/week15/allofsudden.webp"
+    },
+    "father": {
+      "title": "Fatherland",
+      "year": "2026",
+      "region": "Poland / Germany / Italy / France",
+      "director": "Paweł Pawlikowski",
+      "type": "Postwar historical drama",
+      "venue": "MoMA",
+      "when": "Fri Dec 4 · 7:00 PM",
+      "format": "DCP · 82 min · MUBI",
+      "event": "Conversation with Paweł Pawlikowski; standby if sold out",
+      "tags": [
+        "CANNES 2026 COMPETITION",
+        "BEST DIRECTOR",
+        "DIRECTOR CONVERSATION"
+      ],
+      "text": "Pawlikowski follows Thomas and Erika Mann through a ruined Germany still evading responsibility. The conversation is valuable, but it collides with three stronger personal matches on Friday night.",
+      "href": "https://www.moma.org/calendar/events/11855",
+      "image": "/chrisfilmguide/images/week15/father.webp"
+    },
+    "minotaur": {
+      "title": "Minotaur / Минотавр",
+      "year": "2026",
+      "region": "Latvia / France / Germany",
+      "director": "Andrey Zvyagintsev",
+      "type": "Political thriller",
+      "venue": "Film at Lincoln Center",
+      "when": "Nov 27–Dec 3 · daily 3:00, 6:00 & 8:45 PM",
+      "format": "DCP · 142 min",
+      "event": "Regular run; tickets on sale",
+      "tags": [
+        "MUBI",
+        "CANNES 2026 · COMPETITION",
+        "GRAND PRIX"
+      ],
+      "text": "Zvyagintsev joins marital suspicion, corporate coercion and wartime conscription in a slow-burn study of private and state corruption. The flexible run makes it easier to fit after the scarce special-focus shows.",
+      "href": "https://www.filmlinc.org/nyff2026/films/minotaur/",
+      "image": "/chrisfilmguide/images/week15/minotaur.webp"
+    },
+    "rashomon": {
+      "title": "Rashomon / 羅生門",
+      "year": "1950",
+      "region": "Japan",
+      "director": "Akira Kurosawa",
+      "type": "Truth-fracture period drama",
+      "venue": "Metrograph",
+      "when": "Fri Nov 27 · 4:00 PM; Sat Nov 28 · 11:00 AM",
+      "format": "DCP · 88 min",
+      "event": "Two screenings; tickets on sale",
+      "tags": [
+        "ALL-TIME CLASSIC",
+        "ASIAN CINEMA",
+        "UNSTABLE TRUTH"
+      ],
+      "text": "Its contradictory testimonies remain cinema’s foundational argument about spectatorship, evidence and self-serving narrative. The Saturday show overlaps Goodbye, Dragon Inn, so Friday is the sensible choice.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999000358",
+      "image": "/chrisfilmguide/images/week17/rashomon.webp"
+    },
+    "separation": {
+      "title": "A Separation / جدایی نادر از سیمین",
+      "year": "2011",
+      "region": "Iran",
+      "director": "Asghar Farhadi",
+      "type": "Moral family drama",
+      "venue": "Metrograph",
+      "when": "Sat Nov 28 · 1:00 PM",
+      "format": "35mm · 123 min",
+      "event": "One listed screening; tickets on sale",
+      "tags": [
+        "IRANIAN CINEMA",
+        "35MM",
+        "ALL-TIME CLASSIC"
+      ],
+      "text": "Farhadi turns a domestic rupture into a web of competing truths where every moral judgment depends on partial knowledge. The 35mm print is valuable, but it lands between Goodbye, Dragon Inn and Railway Sleepers in the same auditorium day.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999000243",
+      "image": "/chrisfilmguide/images/week17/separation.webp"
+    },
+    "salo": {
+      "title": "Salò, or the 120 Days of Sodom",
+      "year": "1975",
+      "region": "Italy / France",
+      "director": "Pier Paolo Pasolini",
+      "type": "Transgressive political allegory",
+      "venue": "Metrograph",
+      "when": "Sat Dec 5 · 11:00 PM",
+      "format": "35mm · 116 min",
+      "event": "Late show; tickets on sale",
+      "tags": [
+        "35MM",
+        "TRANSGRESSIVE CANON",
+        "CULT"
+      ],
+      "text": "Pasolini’s final film remains difficult because its formal control binds fascist power to spectatorship and consumption. The 35mm late show deserves classic status, but only if its brutality is the experience you want after a guest-heavy Saturday.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999000023",
+      "image": "/chrisfilmguide/images/week17/salo.webp"
+    },
+    "devils": {
+      "title": "The Devils — Director’s Cut",
+      "year": "1971",
+      "region": "United Kingdom",
+      "director": "Ken Russell",
+      "type": "Religious-political fever dream",
+      "venue": "IFC Center",
+      "when": "Nov 27–Dec 3 · Fri 11:00 AM, 4:40, 9:35 & 11:50 PM; 35mm Sat/Sun 3:50 PM",
+      "format": "35mm Sat/Sun; 4K restoration otherwise · 117 min",
+      "event": "Two 35mm sessions; tickets on sale",
+      "tags": [
+        "35MM",
+        "NEW 4K RESTORATION",
+        "TRANSGRESSIVE CANON"
+      ],
+      "text": "Russell’s assault on church, state and sexual repression remains one of the defining transgressive studio films. Choose Saturday or Sunday at 3:50 for 35mm rather than the more available digital sessions.",
+      "href": "https://www.ifccenter.com/films/the-devils/",
+      "image": "/chrisfilmguide/images/week15/devils.webp"
+    },
+    "scenes": {
+      "title": "Scenes from the Divide",
+      "year": "2026",
+      "region": "United States",
+      "director": "Alison Klayman",
+      "type": "Political short documentary",
+      "venue": "IFC Center",
+      "when": "Mon Nov 30 · 6:00 PM",
+      "format": "DCP · 32 min",
+      "event": "Q&A with Klayman, Molly Crabapple and Nicole Krishtul; moderated by David Osit",
+      "tags": [
+        "DIRECTOR Q&A",
+        "DOCUMENTARY ETHICS",
+        "ONE NIGHT"
+      ],
+      "text": "Klayman enters New York Jewish households divided over Palestine, Israel and electoral politics, making access and editorial responsibility central to the film’s stakes. The unusually full guest panel makes this one-night encore far more valuable than its short runtime suggests.",
+      "href": "https://www.ifccenter.com/films/scenes-from-the-divide-2/",
+      "image": "/chrisfilmguide/images/week16/history.webp"
+    },
+    "tangles": {
+      "title": "Tangles",
+      "year": "2026",
+      "region": "United States",
+      "director": "Leah Nelson",
+      "type": "Animated family drama",
+      "venue": "IFC Center",
+      "when": "Fri Nov 27 · 1:30 & 2:05 PM",
+      "format": "DCP · 102 min",
+      "event": "Q&As with Bryan Cranston after both sessions",
+      "tags": [
+        "BRYAN CRANSTON Q&A",
+        "SPECIAL ENGAGEMENT"
+      ],
+      "text": "The graphic-novel adaptation uses animation to render a family’s experience of Alzheimer’s. Its two Bryan Cranston Q&As are the event draw; book only if the guest matters more than the direct-focus repertory choices.",
+      "href": "https://www.ifccenter.com/films/tangles/",
+      "image": "/chrisfilmguide/images/week16/host.webp"
+    },
+    "bestsecret": {
+      "title": "The Best Secret Agent / 天字第一號",
+      "year": "1964",
+      "region": "Taiwan",
+      "director": "Zhang Ying",
+      "type": "Espionage melodrama",
+      "venue": "Metrograph",
+      "when": "Fri Nov 27 · 6:00 PM",
+      "format": "DCP · 102 min",
+      "event": "One listed screening; tickets on sale",
+      "tags": [
+        "TAIWANESE CINEMA",
+        "RARE SCREENING"
+      ],
+      "text": "A popular Taiwanese spy thriller rarely visible in New York, mixing wartime sabotage with star-crossed romance. It is the discovery choice for Friday evening, though The Fin’s filmmaker Q&A at 7 PM carries the stronger occasion.",
+      "href": "https://metrograph.com/taiyupian-spy-games/",
+      "image": "/chrisfilmguide/images/week17/bestsecret.webp"
+    },
+    "yousee": {
+      "title": "You Can See Everything",
+      "year": "2026",
+      "region": "United States",
+      "director": "Nathan Fielder & Lance Oppenheim",
+      "type": "Self-reflexive documentary",
+      "venue": "Quad Cinema / MoMA",
+      "when": "Quad Dec 4–10 daily; MoMA Wed Dec 9 · 7:00 PM",
+      "format": "DCP · 174 min · A24",
+      "event": "MoMA Contenders screening; no guest announced",
+      "tags": [
+        "A24",
+        "DOCUMENTARY ETHICS",
+        "PERSONAL MATCH"
+      ],
+      "text": "Its manipulation, consent and unstable authorship remain a durable taste signal. Since you have already seen it, the regular run and guestless MoMA presentation are rewatch options rather than scarce priorities.",
+      "href": "https://quadcinema.com/film/you-can-see-everything/",
+      "image": "/chrisfilmguide/images/week15/yousee.webp"
+    },
+    "poetry": {
+      "title": "Poetry / 시",
+      "year": "2010",
+      "region": "South Korea",
+      "director": "Lee Chang-dong",
+      "type": "Moral drama",
+      "venue": "Metrograph",
+      "when": "Fri Dec 4 · 2:00 PM; Sun Dec 6 · 11:00 AM",
+      "format": "4K DCP · 139 min",
+      "event": "Two screenings; tickets on sale",
+      "tags": [
+        "#1 TOP PICK",
+        "SPECIAL FOCUS",
+        "LEE CHANG-DONG",
+        "RARE RETURN"
+      ],
+      "text": "Lee’s devastating study of beauty, complicity and a grandmother’s moral awakening is the week’s clearest direct-focus priority. Sunday morning is the practical choice; Friday afternoon makes an excellent start but leaves little room before the evening’s competing guest events.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999003669",
+      "image": "/chrisfilmguide/images/week18/poetry.webp"
+    },
+    "stalker": {
+      "title": "Stalker / Сталкер",
+      "year": "1979",
+      "region": "Soviet Union",
+      "director": "Andrei Tarkovsky",
+      "type": "Metaphysical science fiction",
+      "venue": "Metrograph",
+      "when": "Sun Dec 6 · 9:00 PM",
+      "format": "DCP · 163 min",
+      "event": "Additional dates Dec 11 and 19",
+      "tags": [
+        "SPECIAL FOCUS",
+        "ANDREI TARKOVSKY",
+        "LATE SHOW"
+      ],
+      "text": "The Zone remains one of cinema’s great spaces for thought, faith and disappointed desire. Sunday is viable after the afternoon events, but the Dec 11 matinee is easier if a three-hour late show would blunt the experience.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999001012",
+      "image": "/chrisfilmguide/images/week18/stalker.webp"
+    },
+    "friendshouse": {
+      "title": "The Friend’s House Is Here",
+      "year": "2026",
+      "region": "Iran / United States",
+      "director": "Maryam Ataei & Hossein Keshavarz",
+      "type": "Documentary portrait",
+      "venue": "Film Forum",
+      "when": "Opens Fri Dec 4 · 7:45 PM; Sat Dec 5 · 5:30 PM; Sun Dec 6 · 3:45 PM",
+      "format": "DCP · runtime on official listing",
+      "event": "Q&As Fri/Sat; filmmaker introduction Sun",
+      "tags": [
+        "IRANIAN CINEMA",
+        "FILMMAKER Q&A",
+        "NEW RELEASE"
+      ],
+      "text": "A portrait of actress and filmmaker Behnaz Jafari links cinema, censorship and the social world built around filmmaking. The opening-weekend guests make this the strongest Middle Eastern-cinema release just beyond the current week.",
+      "href": "https://filmforum.org/events",
+      "image": "/chrisfilmguide/images/week14/gentlecreature.webp"
+    },
+    "nuisance": {
+      "title": "Nuisance Bear",
+      "year": "2025",
+      "region": "United States / Canada",
+      "director": "Gabriela Osio Vanden & Jack Weisman",
+      "type": "Observational environmental documentary",
+      "venue": "IFC Center",
+      "when": "Dec 4–10 · Q&As Sat 6:30 PM & Sun 1:15 PM",
+      "format": "DCP · 89 min · MUBI",
+      "event": "Sat: both directors; Sun: Jack Weisman · MUBI GO Dec 4–10",
+      "tags": [
+        "#3 TOP PICK",
+        "MUBI GO",
+        "DIRECTOR Q&A",
+        "SUNDANCE 2026 GRAND JURY PRIZE"
+      ],
+      "text": "By placing the camera with polar bears navigating tourism, surveillance and wildlife control, the film reverses nature-documentary conventions and asks who gets to define a nuisance. Use MUBI GO on an eligible event session if the app permits it; Saturday has the fuller guest lineup.",
+      "href": "https://www.ifccenter.com/films/nuisance-bear/",
+      "image": "/chrisfilmguide/images/week18/nuisance.webp"
+    },
+    "rose": {
+      "title": "Rose",
+      "year": "2026",
+      "region": "Austria / Germany",
+      "director": "Markus Schleinzer",
+      "type": "Historical identity drama",
+      "venue": "IFC Center",
+      "when": "Opens Fri Dec 11",
+      "format": "DCP · 94 min · MUBI",
+      "event": "NYC opening confirmed",
+      "tags": [
+        "MUBI",
+        "BERLINALE 2026 COMPETITION",
+        "IDENTITY / PERFORMANCE"
+      ],
+      "text": "Sandra Hüller plays a woman surviving by assuming a dead soldier’s identity in a patriarchal village. Its performance of unstable truth remains a close match when it opens next Friday.",
+      "href": "https://www.ifccenter.com/films/rose/",
+      "image": "/chrisfilmguide/images/week16/rose.webp"
+    },
+    "lagradiva": {
+      "title": "La Gradiva",
+      "year": "2026",
+      "region": "France",
+      "director": "Marine Atlan",
+      "type": "Psychological drama",
+      "venue": "IFC Center",
+      "when": "Sold-out sneak Wed Dec 16 · 6:30 PM; opens Fri Dec 18",
+      "format": "DCP",
+      "event": "Dec 16 Q&A sold out; Dec 18 intro and Dec 19 Q&A / intro on sale",
+      "tags": [
+        "CANNES 2026",
+        "DIRECTOR Q&A",
+        "ADVANCE TICKET ALERT"
+      ],
+      "text": "The Dec 16 sneak preview is the correct ticket to prioritize because Marine Atlan joins for a full Q&A. The opening-weekend sessions provide two fallback guest formats.",
+      "href": "https://www.ifccenter.com/films/la-gradiva/",
+      "image": "/chrisfilmguide/images/week13/lagradiva.webp"
+    },
+    "friend": {
+      "title": "The Friend’s House Is Here",
+      "year": "2026",
+      "region": "Iran / United States",
+      "director": "Maryam Ataei & Hossein Keshavarz",
+      "type": "Underground-arts drama",
+      "venue": "Film Forum",
+      "when": "Dec 4–10 · Q&As Fri 7:45 PM & Sat 5:30 PM; intro Sun 3:45 PM; ArteEast Thu 7:45 PM",
+      "format": "DCP · 96 min",
+      "event": "Filmmakers at Fri/Sat/Sun sessions",
+      "tags": [
+        "#2 TOP PICK",
+        "IRANIAN CINEMA",
+        "FILMMAKER Q&A",
+        "SUNDANCE 2026"
+      ],
+      "text": "Shot secretly in Tehran, the film blurs performance and lived experience as two women navigate friendship, creative work and surveillance. Its questions about artistic compromise, authorship and the cost of making images make it an unusually close personal match; choose Friday or Saturday for the full Q&A.",
+      "href": "https://filmforum.org/film/the-friends-house-is-here",
+      "image": "/chrisfilmguide/images/week18/friend.webp"
+    },
+    "tickets": {
+      "title": "Tickets",
+      "year": "2005",
+      "region": "Italy / United Kingdom",
+      "director": "Ermanno Olmi, Abbas Kiarostami & Ken Loach",
+      "type": "Train anthology",
+      "venue": "Metrograph",
+      "when": "Wed Dec 9 · 7:30 PM",
+      "format": "DCP · 109 min",
+      "event": "One screening; tickets on sale",
+      "tags": [
+        "SPECIAL FOCUS",
+        "ABBAS KIAROSTAMI",
+        "ONE SHOW",
+        "RARE SCREENING"
+      ],
+      "text": "Three linked journeys turn a train into a moving social system of fantasy, class and migration. Kiarostami contributes one segment, but the one-show New York rarity and the anthology’s shifting perspective make this essential Special Focus coverage.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999005101",
+      "image": "/chrisfilmguide/images/week18/tickets.webp"
+    },
+    "daughters": {
+      "title": "Daughters of the Dust — On Cinematography",
+      "year": "1991",
+      "region": "United States",
+      "director": "Julie Dash",
+      "type": "Historical drama / visual-culture event",
+      "venue": "Metrograph",
+      "when": "Fri Dec 4 · 7:00 PM",
+      "format": "DCP · 112 min",
+      "event": "Conversation with Arthur Jafa and Shawn Peters",
+      "tags": [
+        "ARTHUR JAFA",
+        "CINEMATOGRAPHY TALK",
+        "ONE NIGHT"
+      ],
+      "text": "Julie Dash’s landmark feature receives the week’s most substantial craft conversation. Jafa and Peters discussing Black visual culture makes this a rare event upgrade, although it directly conflicts with Museum Hours, Fatherland and The Friend’s House Is Here.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999005112",
+      "image": "/chrisfilmguide/images/week18/daughters.webp"
+    },
+    "museum": {
+      "title": "Museum Hours",
+      "year": "2012",
+      "region": "Austria / United States",
+      "director": "Jem Cohen",
+      "type": "Hybrid fiction / essay film",
+      "venue": "Metrograph",
+      "when": "Fri Dec 4 · 7:15 PM",
+      "format": "DCP · 107 min",
+      "event": "Q&A with Jem Cohen, moderated by Ryan Krivoshey",
+      "tags": [
+        "JEM COHEN Q&A",
+        "FICTION / NONFICTION",
+        "ONE NIGHT"
+      ],
+      "text": "Cohen lets scripted encounter, observation and Bruegel’s paintings flow into one another until the museum becomes a living social space. The filmmaker Q&A is a strong fit for your interest in unstable documentary boundaries, but Friday offers several rarer direct matches.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999005115",
+      "image": "/chrisfilmguide/images/week18/museum.webp"
+    },
+    "time": {
+      "title": "Time Indefinite",
+      "year": "1993",
+      "region": "United States",
+      "director": "Ross McElwee",
+      "type": "First-person documentary",
+      "venue": "Metrograph",
+      "when": "Sat Dec 5 · 3:20 PM",
+      "format": "35mm · 103 min",
+      "event": "Q&A with Ross McElwee",
+      "tags": [
+        "35MM",
+        "FILMMAKER Q&A",
+        "DOCUMENTARY ETHICS"
+      ],
+      "text": "McElwee turns family life, mortality and the presence of his own camera into one inseparable subject. The 35mm print and filmmaker conversation make this the week’s strongest nonfiction-authorship event after Nuisance Bear.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999005121",
+      "image": "/chrisfilmguide/images/week18/time.webp"
+    },
+    "fjord": {
+      "title": "Fjord",
+      "year": "2026",
+      "region": "Romania / France / Norway / Sweden / Denmark",
+      "director": "Cristian Mungiu",
+      "type": "Moral family drama",
+      "venue": "MoMA / Quad Cinema",
+      "when": "MoMA Mon Dec 7 · 7:00 PM; Quad daily",
+      "format": "DCP · 146 min · NEON",
+      "event": "MoMA Contenders screening; limited-capacity ticket policy",
+      "tags": [
+        "NEON",
+        "CANNES 2026 COMPETITION",
+        "PALME D’OR"
+      ],
+      "text": "Mungiu observes a child-protection conflict from enough distance that every moral certainty keeps shifting. The MoMA presentation is the high-pressure occasion, while the Quad run is the calmer fallback.",
+      "href": "https://www.moma.org/calendar/events/11859",
+      "image": "/chrisfilmguide/images/week18/fjord.webp"
+    },
+    "friendfestival": {
+      "title": "The Friend’s House Is Here",
+      "year": "2026",
+      "region": "Iran / United States",
+      "director": "Maryam Ataei & Hossein Keshavarz",
+      "type": "Underground-arts drama",
+      "venue": "Film Forum",
+      "when": "Dec 4–10 · guest shows Fri/Sat/Sun",
+      "format": "DCP · 96 min",
+      "event": "Sundance 2026 U.S. Dramatic Competition · Special Jury Award for Ensemble Cast",
+      "tags": [
+        "SUNDANCE 2026",
+        "U.S. DRAMATIC COMPETITION",
+        "FILMMAKER Q&A"
+      ],
+      "text": "Its Sundance award recognizes the ensemble, but the more important reason to go is how the film turns artistic life under surveillance into form. The guest sessions give direct access to the practical ethics behind that production.",
+      "href": "https://filmforum.org/film/the-friends-house-is-here",
+      "image": "/chrisfilmguide/images/week18/friend.webp"
+    },
+    "anna": {
+      "title": "Les rendez-vous d’Anna",
+      "year": "1978",
+      "region": "Belgium / France / West Germany",
+      "director": "Chantal Akerman",
+      "type": "Modernist travel drama",
+      "venue": "Metrograph",
+      "when": "Wed Dec 9 · 5:00 PM",
+      "format": "4K DCP · 127 min",
+      "event": "One screening; tickets on sale",
+      "tags": [
+        "4K",
+        "CHANTAL AKERMAN",
+        "ONE SHOW"
+      ],
+      "text": "Akerman turns a filmmaker’s promotional journey into a map of alienation, family and transient intimacy. The early show pairs naturally with Tickets at 7:30 for the week’s best repertory double feature.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999004850",
+      "image": "/chrisfilmguide/images/week15/anna.webp"
+    },
+    "suzhou": {
+      "title": "Suzhou River / 苏州河",
+      "year": "2000",
+      "region": "China / Germany",
+      "director": "Lou Ye",
+      "type": "Noir romance",
+      "venue": "Metrograph",
+      "when": "Mon Dec 7 · 4:30 PM",
+      "format": "DCP · 83 min",
+      "event": "One screening; tickets on sale",
+      "tags": [
+        "ASIAN CINEMA",
+        "SIXTH GENERATION",
+        "RARE SCREENING"
+      ],
+      "text": "Lou Ye filters Shanghai through an unseen videographer and a Vertigo-like obsession, making narration itself unstable. Its short runtime leaves room for Fjord or the Filipiñana event later Monday.",
+      "href": "https://metrograph.com/film/?vista_film_id=9999003167",
+      "image": "/chrisfilmguide/images/week14/suzhou.webp"
+    },
+    "rains": {
+      "title": "Rains Over Babel / Llueve sobre Babel",
+      "year": "2025",
+      "region": "Colombia / United States / Spain",
+      "director": "Gala del Sol",
+      "type": "Queer tropical-punk fantasy",
+      "venue": "Museum of the Moving Image",
+      "when": "Sat Dec 5 · 5:00 PM",
+      "format": "DCP",
+      "event": "Q&A with Gala del Sol and Celina Biurrun, moderated by Michelladonna",
+      "tags": [
+        "FILMMAKERS IN PERSON",
+        "QUEER CULT CINEMA",
+        "NEW YORK EVENT"
+      ],
+      "text": "A neon purgatory, a personification of death and a band of misfits turn Dante into maximalist tropical camp. The filmmaker event is a strong cult discovery, though it conflicts with the end of Time Indefinite and the Nuisance Bear Q&A.",
+      "href": "https://movingimage.org/event/rains-over-babel/",
+      "image": "/chrisfilmguide/images/week18/rains.webp"
+    },
+    "naza": {
+      "title": "NAZA",
+      "year": "2026",
+      "region": "Israel / Palestine",
+      "director": "Yuval Abraham & Rachel Szor",
+      "type": "Political documentary",
+      "venue": "IFC Center / MoMA",
+      "when": "Thu Dec 10 · IFC 7:05 PM; MoMA 7:00 PM",
+      "format": "DCP",
+      "event": "IFC Q&A with both directors; MoMA Contenders screening",
+      "tags": [
+        "DIRECTOR Q&A",
+        "DOCUMENTARY ETHICS",
+        "CONFLICT"
+      ],
+      "text": "The IFC Q&A is the clear version to choose, but it conflicts almost exactly with the MoMA screening and Film Forum’s ArteEast presentation. Book the guest-bearing IFC session if this remains a current target.",
+      "href": "https://www.ifccenter.com/films/naza/",
+      "image": "/chrisfilmguide/images/week15/naza.webp"
+    },
+    "coward": {
+      "title": "Coward",
+      "year": "2026",
+      "region": "Belgium / France / Netherlands",
+      "director": "Lukas Dhont",
+      "type": "World War I romance / theater drama",
+      "venue": "IFC Center",
+      "when": "Sneak preview Thu Dec 17 · 6:15 & 9:15 PM; opens Fri Dec 25",
+      "format": "DCP · 120 min · MUBI",
+      "event": "6:15 PM Q&A; 9:15 PM extended introduction with Lukas Dhont",
+      "tags": [
+        "MUBI",
+        "DIRECTOR Q&A",
+        "CANNES 2026 COMPETITION"
+      ],
+      "text": "Dhont sets queer intimacy and theatrical performance against the machinery of the First World War. The Dec 17 sneak preview is the meaningful ticket: choose 6:15 for the full filmmaker conversation, with 9:15 as the extended-introduction fallback.",
+      "href": "https://www.ifccenter.com/films/coward/",
+      "image": "/chrisfilmguide/images/week18/coward.webp"
+    }
+  },
+  "top": [
+    "poetry",
+    "friend",
+    "nuisance"
+  ],
+  "picks": [
+    "poetry",
+    "friend",
+    "nuisance",
+    "tickets",
+    "sacrifice",
+    "daughters",
+    "museum",
+    "time",
+    "blackox",
+    "fjord",
+    "yousee",
+    "rains",
+    "anna",
+    "salo"
+  ],
+  "sections": [
+    [
+      "special",
+      "01 / 🎯 SPECIAL FOCUS",
+      "Lee, Kiarostami, Tarkovsky and Hamaguchi",
+      [
+        "poetry",
+        "tickets",
+        "sacrifice",
+        "stalker",
+        "allofsudden"
+      ]
+    ],
+    [
+      "asian",
+      "02 / 🌏 ASIAN CINEMA",
+      "East and West Asian cinema",
+      [
+        "poetry",
+        "friend",
+        "blackox",
+        "suzhou",
+        "tickets"
+      ]
+    ],
+    [
+      "festival",
+      "04 / 🏆 FESTIVAL",
+      "Recent priority-festival selections screening in NYC",
+      [
+        "friendfestival",
+        "nuisance",
+        "fjord",
+        "allofsudden",
+        "father"
+      ]
+    ],
+    [
+      "classics",
+      "03 / 🎞 ALL-TIME CLASSICS",
+      "Prints, restorations and radical canon",
+      [
+        "sacrifice",
+        "tickets",
+        "anna",
+        "salo"
+      ]
+    ],
+    [
+      "new",
+      "05 / 🆕 NEW HITS",
+      "Current independent and international releases",
+      [
+        "friend",
+        "nuisance",
+        "yousee",
+        "blackox",
+        "fjord"
+      ]
+    ],
+    [
+      "worth",
+      "06 / ⭐ WORTH SEEING",
+      "Nonfiction form and filmmaker conversations",
+      [
+        "daughters",
+        "museum",
+        "time"
+      ]
+    ],
+    [
+      "noteworthy",
+      "07 / 🎥 OTHER NOTEWORTHY SCREENINGS",
+      "Strong alternatives with a distinct reason to go",
+      [
+        "rains",
+        "suzhou",
+        "blackox"
+      ]
+    ]
+  ],
+  "schedule": [
+    [
+      {
+        "venue": "Roxy Cinema",
+        "title": "Our Hero, Balthazar — Oscar Boyson / Jaeden Martell Q&A",
+        "times": [
+          "7:00 PM"
+        ],
+        "href": "https://www.roxycinemanewyork.com/events/qa-with-oscar-boyson-and-jaeden-martell/"
+      },
+      {
+        "venue": "MoMA",
+        "title": "Fatherland — Paweł Pawlikowski conversation",
+        "times": [
+          "7:00 PM"
+        ],
+        "href": "https://www.moma.org/calendar/events/11855"
+      },
+      {
+        "venue": "Quad Cinema",
+        "title": "Jane Elliott Against the World — Zoom Q&A",
+        "times": [
+          "7:15 PM"
+        ],
+        "href": "https://quadcinema.com/film/jane-elliot-against-the-world/"
+      },
+      {
+        "venue": "IFC Center",
+        "title": "It’s a Wonderful Life — 35mm",
+        "times": [
+          "7:00 PM"
+        ],
+        "href": "https://www.ifccenter.com/films/its-a-wonderful-life/"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Kaili Blues",
+        "times": [
+          "11:15 AM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000148"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Blue + Chinese Series — 35mm",
+        "times": [
+          "1:30 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999005118"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Day Night Day Night — 35mm / Q&A",
+        "times": [
+          "6:00 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999005122"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Remake — Ross McElwee intro",
+        "times": [
+          "6:10 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999005123"
+      },
+      {
+        "venue": "MoMA",
+        "title": "Coyote vs. Acme — Dave Green / Will Forte / Chris DeFaria",
+        "times": [
+          "2:00 PM"
+        ],
+        "href": "https://www.moma.org/calendar/film/5953"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Nayak (The Hero) — 35mm / Genevieve Yue intro",
+        "times": [
+          "1:45 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999005125"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Leviathan — Lucien Castaing-Taylor Q&A",
+        "times": [
+          "4:15 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999003402"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Still Life + Train-Trains #2 — intro",
+        "times": [
+          "4:20 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999005126"
+      },
+      {
+        "venue": "MoMI",
+        "title": "Pinball — Naveen Chaubal / Bryn Silverman",
+        "times": [
+          "3:00 PM"
+        ],
+        "href": "https://movingimage.org/event/pinball/"
+      },
+      {
+        "venue": "MoMI",
+        "title": "The Man Who Shot Liberty Valance — Matías Piñeiro",
+        "times": [
+          "4:00 PM"
+        ],
+        "href": "https://movingimage.org/event/the-man-who-shot-liberty-valance/"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Members Only: Filipiñana — Rafael Manuel conversation",
+        "times": [
+          "6:30 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999005158"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Ana and the Wolves — 35mm",
+        "times": [
+          "6:50 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999005064"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Memento — 35mm",
+        "times": [
+          "9:15 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999005093"
+      },
+      {
+        "venue": "IFC Center",
+        "title": "Hundreds of Beavers — Jon Truei in person",
+        "times": [
+          "9:15 PM"
+        ],
+        "href": "https://www.ifccenter.com/films/hundreds-of-beavers/"
+      }
+    ],
+    [
+      {
+        "venue": "MoMA",
+        "title": "The Further Mis-Adventures of Cliff Booth",
+        "times": [
+          "7:00 PM"
+        ],
+        "href": "https://www.moma.org/calendar/film/5953"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "The Ascent",
+        "times": [
+          "5:00 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999003425"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Taxi Driver — 4K",
+        "times": [
+          "9:30 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000036"
+      },
+      {
+        "venue": "IFC Center",
+        "title": "Union Town — Barbara Kopple / subjects Q&A",
+        "times": [
+          "6:40 PM"
+        ],
+        "href": "https://www.ifccenter.com/films/union-town/"
+      },
+      {
+        "venue": "MoMA",
+        "title": "Left Bank, Right Bank shorts — Laurence Braunberger intro",
+        "times": [
+          "6:30 PM"
+        ],
+        "href": "https://www.moma.org/calendar/?date=2026-12-09&happening_filter=Film"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Rashomon",
+        "times": [
+          "5:20 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000358"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Tetsuo: The Iron Man",
+        "times": [
+          "8:45 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000929"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Lost Highway — 4K",
+        "times": [
+          "9:45 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999001208"
+      },
+      {
+        "venue": "IFC Center",
+        "title": "Union Town — Barbara Kopple / subjects Q&A",
+        "times": [
+          "6:40 PM"
+        ],
+        "href": "https://www.ifccenter.com/films/union-town/"
+      },
+      {
+        "venue": "IFC Center",
+        "title": "NAZA — Yuval Abraham / Rachel Szor Q&A",
+        "times": [
+          "7:05 PM"
+        ],
+        "href": "https://www.ifccenter.com/films/naza/"
+      }
+    ]
+  ],
+  "soon": [
+    "rose",
+    "coward",
+    "stalker"
+  ],
+  "releases": [
+    "lagradiva"
+  ],
+  "events": [
+    [
+      "DEC 4 · 6:30 PM",
+      "Black Ox — Tsuta Tetsuichirô conversation",
+      "https://www.moma.org/calendar/events/11937",
+      "MoMA · director conversation after the film; tickets subject to MoMA availability."
+    ],
+    [
+      "DEC 4 · 7:00 PM",
+      "Daughters of the Dust — Arthur Jafa / Shawn Peters",
+      "https://metrograph.com/film/?vista_film_id=9999005112",
+      "Metrograph · post-screening cinematography conversation. Tickets on sale."
+    ],
+    [
+      "DEC 4 · 7:00 PM",
+      "Fatherland — Paweł Pawlikowski conversation",
+      "https://www.moma.org/calendar/events/11855",
+      "MoMA · limited Contenders ticketing; standby line begins one hour before if sold out."
+    ],
+    [
+      "DEC 4 · 7:15 PM",
+      "Museum Hours — Jem Cohen Q&A",
+      "https://metrograph.com/film/?vista_film_id=9999005115",
+      "Metrograph · moderated by Ryan Krivoshey. Tickets on sale."
+    ],
+    [
+      "DEC 4 · 7:45 PM",
+      "The Friend’s House Is Here — filmmaker Q&A",
+      "https://filmforum.org/film/the-friends-house-is-here",
+      "Film Forum · Maryam Ataei and Hossein Keshavarz; second Q&A Dec 5 at 5:30 PM. Tickets on sale."
+    ],
+    [
+      "DEC 5 · 3:20 PM",
+      "Time Indefinite — Ross McElwee Q&A",
+      "https://metrograph.com/film/?vista_film_id=9999005121",
+      "Metrograph · 35mm and filmmaker conversation. Tickets on sale."
+    ],
+    [
+      "DEC 5 · 5:00 PM",
+      "Rains Over Babel — Gala del Sol / Celina Biurrun",
+      "https://movingimage.org/event/rains-over-babel/",
+      "MoMI · moderated by Michelladonna. Tickets on sale."
+    ],
+    [
+      "DEC 5 · 6:00 PM",
+      "Day Night Day Night — Loktev / Taylor / Colón",
+      "https://metrograph.com/film/?vista_film_id=9999005122",
+      "Metrograph · 35mm; moderated by Joseph Krings, ACE. Tickets on sale."
+    ],
+    [
+      "DEC 5 · 6:10 PM",
+      "Remake — Ross McElwee introduction",
+      "https://metrograph.com/film/?vista_film_id=9999005123",
+      "Metrograph · filmmaker introduction. Tickets on sale."
+    ],
+    [
+      "DEC 5 · 6:30 PM",
+      "Nuisance Bear — both directors Q&A",
+      "https://www.ifccenter.com/films/nuisance-bear/",
+      "IFC Center · Gabriela Osio Vanden and Jack Weisman; second Q&A Dec 6 at 1:15 PM with Weisman. Tickets on sale."
+    ],
+    [
+      "DEC 6 · 1:45 PM",
+      "Nayak — Genevieve Yue introduction",
+      "https://metrograph.com/film/?vista_film_id=9999005125",
+      "Metrograph · one 35mm screening. Tickets on sale."
+    ],
+    [
+      "DEC 6 · 3:00 PM",
+      "Pinball — Naveen Chaubal / Bryn Silverman",
+      "https://movingimage.org/event/pinball/",
+      "MoMI · director and producer in person. Tickets on sale."
+    ],
+    [
+      "DEC 6 · 4:00 PM",
+      "The Man Who Shot Liberty Valance — Matías Piñeiro",
+      "https://movingimage.org/event/the-man-who-shot-liberty-valance/",
+      "MoMI · filmmaker in person; book signing at 3:00 PM. Tickets on sale."
+    ],
+    [
+      "DEC 6 · 4:15 PM",
+      "Leviathan — Lucien Castaing-Taylor Q&A",
+      "https://metrograph.com/film/?vista_film_id=9999003402",
+      "Metrograph · moderated by Ryan Krivoshey. Tickets on sale."
+    ],
+    [
+      "DEC 6 · 8:30 PM",
+      "Concessions — Mas Bouzidi and cast Q&A",
+      "https://www.roxycinemanewyork.com/screenings/concessions-35mm-qa/",
+      "Roxy · writer-director Mas Bouzidi with Rob Riordan, Jonathan Lorenzo Price and Lana Rockwell. Tickets on sale."
+    ],
+    [
+      "DEC 7 · 6:30 PM",
+      "Filipiñana — Rafael Manuel conversation",
+      "https://metrograph.com/film/?vista_film_id=9999005158",
+      "Metrograph members-only screening; writer-director present."
+    ],
+    [
+      "DEC 7 · 9:15 PM",
+      "Hundreds of Beavers — Jon Truei in person",
+      "https://www.ifccenter.com/films/hundreds-of-beavers/",
+      "IFC Center · actor and fight coordinator at holiday screening. Tickets on sale."
+    ],
+    [
+      "DEC 9–10 · 6:40 PM",
+      "Union Town — Barbara Kopple / subjects Q&As",
+      "https://www.ifccenter.com/films/union-town/",
+      "IFC Center · director and film subjects at both listed sessions. Tickets on sale."
+    ],
+    [
+      "DEC 10 · 7:05 PM",
+      "NAZA — Yuval Abraham / Rachel Szor Q&A",
+      "https://www.ifccenter.com/films/naza/",
+      "IFC Center · Yuval Abraham and Rachel Szor, moderated by Laura Poitras. Tickets on sale."
+    ],
+    [
+      "DEC 11 · 5:00 PM",
+      "Keane — Lodge Kerrigan Q&A",
+      "https://metrograph.com/film/9999005114-keane/",
+      "Metrograph · moderated by Ryan Krivoshey. Tickets on sale."
+    ],
+    [
+      "DEC 12 · 6:45 PM",
+      "Andrew Norman Wilson: Sound Works — filmmaker in person",
+      "https://metrograph.com/film/9999005136-andrew-norman-wilson-sound-works/",
+      "Metrograph · special presentation with Andrew Norman Wilson. Tickets on sale."
+    ],
+    [
+      "DEC 14 · 7:00 PM",
+      "Film About a Father Who — Lynne Sachs Q&A",
+      "https://www.roxycinemanewyork.com/screenings/film-about-a-father-who-qa/",
+      "Roxy · Dec 14 moderated by Phillip Lopate; Dec 17 moderated by Jem Cohen. Tickets on sale."
+    ],
+    [
+      "DEC 16 · 6:30 PM",
+      "La Gradiva — Marine Atlan Q&A",
+      "https://www.ifccenter.com/films/la-gradiva/",
+      "IFC Center · Dec 16 Q&A sold out; Dec 18 extended intro and Dec 19 Q&A / extended intro with Marine Atlan are on sale."
+    ],
+    [
+      "DEC 16 & 18 · 7:50 PM",
+      "To Hold a Mountain — filmmaker Q&As",
+      "https://filmforum.org/film/to-hold-a-mountain",
+      "Film Forum · Biljana Tutorov and Petar Glomazić. Tickets on sale."
+    ],
+    [
+      "DEC 17 · 6:15 & 9:15 PM",
+      "Coward — Lukas Dhont Q&A / extended intro",
+      "https://www.ifccenter.com/films/coward/",
+      "IFC Center · Q&A after 6:15; extended introduction at 9:15. Tickets on sale."
+    ],
+    [
+      "DEC 19 · 4:45 PM",
+      "Metropolitan — special guests Q&A",
+      "https://metrograph.com/film/9999004611-metropolitan/",
+      "Metrograph · guest list not yet published on the official page. Tickets on sale."
+    ]
+  ]
+}
