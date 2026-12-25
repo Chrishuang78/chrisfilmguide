@@ -65,16 +65,16 @@
       "director": "Hou Hsiao-hsien",
       "type": "Urban youth trance",
       "venue": "Metrograph",
-      "when": "Sat Nov 28 · 11:00 PM",
+      "when": "Sat Dec 26 · 10 PM; Sun Dec 27 · 3:10 PM",
       "format": "DCP · 107 min",
-      "event": "One weekly screening; tickets on sale",
+      "event": "Check official listing for availability",
       "tags": [
         "SPECIAL FOCUS",
         "HOU HSIAO-HSIEN",
         "ONE SHOW",
         "LATE SHOW"
       ],
-      "text": "Hou and Mark Lee Ping-bing turn Taipei nightlife into a blue-neon memory already narrated from the future. The late single show is an excellent closer to Metrograph’s Tsai–Apichatpong–Hou Saturday, but its 11 PM start makes it less accessible than the Black Ox event.",
+      "text": "Hou and Lee Ping-bing give Taipei nightlife the texture of a memory already slipping away. Sunday’s afternoon show is the easier way to revisit it on a big screen.",
       "href": "https://metrograph.com/film/?vista_film_id=9999001804",
       "image": "/chrisfilmguide/images/week17/mambo.webp"
     },
@@ -752,9 +752,9 @@
       "director": "Lukas Dhont",
       "type": "World War I romance / theater drama",
       "venue": "IFC Center",
-      "when": "Opens Fri Dec 25 · 12:50, 3:45, 6:40 & 9:35 PM",
+      "when": "Dec 25–31 · daily at 10:35 AM and 3:45 PM; additional sessions on listing",
       "format": "DCP · 120 min · MUBI",
-      "event": "Opening-day tickets listed; Dec 17 guest preview has passed",
+      "event": "IFC lists tickets; no current guest announced",
       "tags": [
         "MUBI",
         "DIRECTOR Q&A",
@@ -817,209 +817,307 @@
       "text": "Seven years of filming let the story of a mother and daughter emerge through the work of tending their mountain pasture. Friday’s conversation is the better occasion to ask how the directors built that relationship and shaped the footage.",
       "href": "https://filmforum.org/film/to-hold-a-mountain",
       "image": "https://npr.brightspotcdn.com/52/36/91a5986a4d7f9f6ee8497d4381f2/31r9eyk00to-hold-a-mountain-still-1.jpg"
+    },
+    "pos": {
+      "title": "Possible Love",
+      "year": "2026",
+      "region": "South Korea",
+      "director": "Lee Chang-dong",
+      "type": "Relationship drama",
+      "venue": "Roxy Cinema",
+      "when": "Tue Dec 29 and Wed Dec 30 · 6 PM",
+      "format": "35mm · 164 min",
+      "event": "No guest announced",
+      "tags": [
+        "SPECIAL FOCUS",
+        "35MM"
+      ],
+      "text": "Lee uses the encounter between two couples to test how well people know the lives they share. The Roxy print is the reason to prioritize this engagement over a routine return.",
+      "href": "https://www.roxycinemanewyork.com/screenings/possible-love",
+      "image": "https://m.media-amazon.com/images/M/MV5BMTk4NjU5NjQtZjQxOS00OGIwLThhM2MtYWU1OTc4Y2M4NGVmXkEyXkFqcGc%40._V1_FMjpg_UX1000_.jpg"
+    },
+    "look": {
+      "title": "Look Back / ルックバック",
+      "year": "2026",
+      "region": "Japan",
+      "director": "Hirokazu Kore-eda",
+      "type": "Live-action coming-of-age drama",
+      "venue": "IFC Center",
+      "when": "Wed Dec 30 · 11:25 AM, 2, 4:30, 7 & 9:30 PM; Thu Dec 31 · 11:25 AM & 2 PM",
+      "format": "Live-action adaptation",
+      "event": "Kore-eda Q&As Jan 8–10; see ticket alerts",
+      "tags": [
+        "SPECIAL FOCUS",
+        "NYC OPENING"
+      ],
+      "text": "Two young artists learn what they can make together and what drawing costs them. The opening is this week; save the later guest session if hearing Kore-eda discuss the adaptation matters more.",
+      "href": "https://www.ifccenter.com/films/look-back/",
+      "image": "https://m.media-amazon.com/images/M/MV5BZjkzMzA0MGItYWUwZS00MWEwLWI2MWMtZjg2YjI1ZTlhMjliXkEyXkFqcGc%40._V1_.jpg"
+    },
+    "south": {
+      "title": "Goodbye South, Goodbye / 南國再見，南國",
+      "year": "1996",
+      "region": "Taiwan",
+      "director": "Hou Hsiao-hsien",
+      "type": "Crime drama",
+      "venue": "Film at Lincoln Center",
+      "when": "Opens Fri Jan 1 · 1, 3:30, 6 & 8:30 PM",
+      "format": "New 4K restoration",
+      "event": "Janus Films theatrical release",
+      "tags": [
+        "SPECIAL FOCUS",
+        "NEW 4K RESTORATION"
+      ],
+      "text": "Hou makes the idle time between small-time schemes as revealing as the schemes themselves. The restoration is the reason to see these long takes in a theater.",
+      "href": "https://www.filmlinc.org/nyff2026/films/goodbye-south-goodbye/",
+      "image": "https://cine-images.com/wp-content/uploads/2017/09/goodbye-south-goodbye-120x160ok.jpg"
     }
   },
   "top": [
-    "he",
-    "mountain",
-    "lagradiva"
+    "pos",
+    "mambo",
+    "look"
   ],
   "picks": [
-    "he",
-    "mountain",
-    "lagradiva",
-    "she",
-    "stalker"
+    "pos",
+    "mambo",
+    "look",
+    "coward"
   ],
   "sections": [
     [
       "special",
       "01 / 🎯 SPECIAL FOCUS",
-      "Hong Sangsoo and Tarkovsky",
+      "Lee, Hou, and Kore-eda",
       [
-        "he",
-        "she",
-        "stalker"
+        "pos",
+        "mambo",
+        "look"
       ]
     ],
     [
       "asian",
       "02 / 🌏 ASIAN CINEMA",
-      "East Asian spotlight",
+      "Taiwan, Korea, and Japan",
       [
-        "she"
-      ]
-    ],
-    [
-      "festival",
-      "04 / 🏆 FESTIVAL",
-      "Festival discoveries",
-      [
-        "mountain"
+        "mambo",
+        "look"
       ]
     ],
     [
       "classics",
       "03 / 🎞 ALL-TIME CLASSICS",
-      "Repertory on the big screen",
+      "Taipei after dark",
       [
-        "stalker"
+        "mambo"
       ]
     ],
     [
       "new",
       "05 / 🆕 NEW HITS",
-      "New NYC engagements",
+      "Holiday openings",
       [
-        "she"
+        "coward",
+        "look"
       ]
     ],
     [
       "worth",
       "06 / ⭐ WORTH SEEING",
-      "Filmmaker conversations",
+      "Drama and performance",
       [
-        "lagradiva"
+        "coward"
       ]
     ],
     [
       "noteworthy",
       "07 / 🎥 OTHER NOTEWORTHY SCREENINGS",
-      "Documentary discoveries",
+      "A rare print engagement",
       [
-        "mountain"
+        "pos"
       ]
     ]
   ],
   "schedule": [
     [
       {
-        "venue": "Film Forum",
-        "title": "Accident",
+        "venue": "Metrograph",
+        "title": "Carol — 35mm",
         "times": [
-          "12:30 PM",
-          "2:45 PM",
-          "5:10 PM",
+          "2:45 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000056"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Eyes Wide Shut — 35mm",
+        "times": [
+          "9:50 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000045"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Trouble in Paradise — 35mm",
+        "times": [
           "7:30 PM"
         ],
-        "href": "https://filmforum.org/film/accident-2026"
+        "href": "https://filmforum.org/film/trouble-in-paradise"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Ikiru",
+        "times": [
+          "4:20 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000381"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Trouble in Paradise — 35mm",
+        "times": [
+          "7:30 PM"
+        ],
+        "href": "https://filmforum.org/film/trouble-in-paradise"
       }
     ],
     [
       {
         "venue": "Film Forum",
-        "title": "Accident — Foster Hirsch introduction",
+        "title": "Trouble in Paradise — 35mm",
+        "times": [
+          "7:50 PM"
+        ],
+        "href": "https://filmforum.org/film/trouble-in-paradise"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Metropolitan",
+        "times": [
+          "9:45 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999004611"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Trouble in Paradise — 35mm",
+        "times": [
+          "8:20 PM"
+        ],
+        "href": "https://filmforum.org/film/trouble-in-paradise"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Ikiru",
+        "times": [
+          "6:50 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000381"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Trouble in Paradise — 35mm",
         "times": [
           "7:30 PM"
         ],
-        "href": "https://filmforum.org/film/accident-2026"
+        "href": "https://filmforum.org/film/trouble-in-paradise"
+      }
+    ],
+    [
+      {
+        "venue": "Metrograph",
+        "title": "Eyes Wide Shut — 35mm",
+        "times": [
+          "3:40 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000045"
       },
       {
         "venue": "Metrograph",
         "title": "Metropolitan",
         "times": [
-          "4:45 PM"
+          "7 PM"
         ],
         "href": "https://metrograph.com/film/?vista_film_id=9999004611"
-      }
-    ],
-    [
+      },
       {
-        "venue": "Roxy",
-        "title": "Persepolis — 35mm",
+        "venue": "Film Forum",
+        "title": "Trouble in Paradise — 35mm",
         "times": [
-          "3 PM"
+          "7:30 PM"
         ],
-        "href": "https://www.roxycinemanewyork.com/screenings/cinema-tehran-presents-persepolis-35mm/"
+        "href": "https://filmforum.org/film/trouble-in-paradise"
       }
     ],
     [
       {
         "venue": "Film Forum",
-        "title": "Madame DuBarry",
+        "title": "Trouble in Paradise — 35mm",
         "times": [
-          "6 PM"
+          "8:30 PM"
         ],
-        "href": "https://filmforum.org/film/madame-dubarry-silent-lubitsch"
-      }
-    ],
-    [
-      {
-        "venue": "Roxy",
-        "title": "Amadeus — 4K restoration",
-        "times": [
-          "6 PM"
-        ],
-        "href": "https://www.roxycinemanewyork.com/screenings/amadeus-4k/"
-      }
-    ],
-    [
-      {
-        "venue": "Roxy",
-        "title": "Persepolis — 35mm",
-        "times": [
-          "7 PM"
-        ],
-        "href": "https://www.roxycinemanewyork.com/screenings/cinema-tehran-presents-persepolis-35mm/"
-      }
-    ],
-    [
-      {
-        "venue": "Metrograph",
-        "title": "Carol — 35mm",
-        "times": [
-          "7:15 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999000056"
+        "href": "https://filmforum.org/film/trouble-in-paradise"
       }
     ]
   ],
   "soon": [
-    "coward"
+    "south"
   ],
   "releases": [],
   "events": [
     [
-      "DEC 18 · 6 PM",
-      "La Gradiva — extended introduction",
-      "https://www.ifccenter.com/films/la-gradiva/",
-      "IFC Center · Marine Atlan. Tickets listed."
+      "DEC 31 · 8:30 PM",
+      "Trouble in Paradise — New Year’s Eve",
+      "https://filmforum.org/film/trouble-in-paradise",
+      "Film Forum · 35mm; last show includes complimentary bubbly."
     ],
     [
-      "DEC 18 · 7:50 PM",
-      "To Hold a Mountain — Q&A",
-      "https://filmforum.org/film/to-hold-a-mountain",
-      "Film Forum · Biljana Tutorov and Petar Glomazić; co-presented by Chicken & Egg Films. Tickets listed."
+      "JAN 4 · 7:50 PM",
+      "Filipiñana — Rafael Manuel Q&A",
+      "https://filmforum.org/events/event/filipinana-january-4",
+      "Film Forum · filmmaker in person."
     ],
     [
-      "DEC 19 · 4:45 PM",
-      "Metropolitan — cast Q&A",
-      "https://metrograph.com/film/?vista_film_id=9999004611",
-      "Metrograph · Allison Rutledge-Parisi, Isabel Gillies, Will Kempe and Dylan Hundley; moderator David Schwartz."
+      "JAN 6 · 6 PM",
+      "All of a Sudden — cast Q&A",
+      "https://filmforum.org/events/event/all-of-a-sudden-january-6",
+      "Film Forum · Virginie Efira and Tao Okamoto."
     ],
     [
-      "DEC 19 · 5:30 PM",
-      "To Hold a Mountain — introduction",
-      "https://filmforum.org/film/to-hold-a-mountain",
-      "Film Forum · Biljana Tutorov and Petar Glomazić; co-presented by Sakhi For South Asian Survivors."
+      "JAN 8 · 7 PM",
+      "Look Back — Hirokazu Kore-eda Q&A",
+      "https://www.ifccenter.com/films/look-back/",
+      "IFC Center · sold out."
     ],
     [
-      "DEC 19 · 6 PM",
-      "La Gradiva — director Q&A",
-      "https://www.ifccenter.com/films/la-gradiva/",
-      "IFC Center · Marine Atlan. Tickets listed."
+      "JAN 9 · 2 PM",
+      "Look Back — Hirokazu Kore-eda Q&A",
+      "https://www.ifccenter.com/films/look-back/",
+      "IFC Center · sold out."
     ],
     [
-      "DEC 19 · 7:30 PM",
-      "Accident — introduction",
-      "https://filmforum.org/film/accident-2026",
-      "Film Forum · Joseph Losey biographer Foster Hirsch. Tickets listed."
+      "JAN 9 · 4:30 PM",
+      "Look Back — Hirokazu Kore-eda Q&A",
+      "https://www.ifccenter.com/films/look-back/",
+      "IFC Center · buy link listed."
     ],
     [
-      "DEC 19 · 9:15 PM",
-      "La Gradiva — extended introduction",
-      "https://www.ifccenter.com/films/la-gradiva/",
-      "IFC Center · Marine Atlan; check availability."
+      "JAN 9 · 7 PM",
+      "Look Back — Hirokazu Kore-eda Q&A",
+      "https://www.ifccenter.com/films/look-back/",
+      "IFC Center · sold out."
+    ],
+    [
+      "JAN 10 · 6:30 PM",
+      "Look Back — Hirokazu Kore-eda Q&A",
+      "https://www.ifccenter.com/films/look-back/",
+      "IFC Center · buy link listed."
     ]
   ]
 }
