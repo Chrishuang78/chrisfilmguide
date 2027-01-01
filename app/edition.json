@@ -889,6 +889,25 @@
       "text": "A golf course turns privilege and labor into a choreography that the film’s framing makes visible. The filmmaker Q&A is a good occasion to hear how Manuel developed that approach and worked with Agoto.",
       "href": "https://filmforum.org/events/event/filipinana-january-4",
       "image": "https://images.sffilm.org/2026/03/FILIPINANA_sffilm_festival_2026_1200x675.jpg"
+    },
+    "ceylan": {
+      "title": "Once Upon a Time in Anatolia / Bir Zamanlar Anadolu’da",
+      "year": "2011",
+      "region": "Turkey",
+      "director": "Nuri Bilge Ceylan",
+      "type": "Procedural drama",
+      "venue": "Asia Society",
+      "when": "Sat Jan 23 · 5:30 PM ET",
+      "format": "35mm · 156 min",
+      "event": "Part of Figures in a Landscape, Jan 22–24",
+      "tags": [
+        "SPECIAL FOCUS",
+        "35MM",
+        "RARE RETROSPECTIVE"
+      ],
+      "text": "A night search becomes a study of what the men conducting it reveal about themselves. This 35mm screening is the strongest single choice in the series; pair it with Distant, also on 35mm at 2 PM.",
+      "href": "https://asiasociety.org/new-york/events/once-upon-time-anatolia",
+      "image": "https://www.eastman.org/sites/default/files/styles/gallery_overlay/public/0623%20-%20Onceuponatime.jpg.webp?itok=sFpa4PRZ&timestamp=1554509376"
     }
   },
   "top": [
@@ -1216,7 +1235,9 @@
       }
     ]
   ],
-  "soon": [],
+  "soon": [
+    "ceylan"
+  ],
   "releases": [],
   "events": [
     [
@@ -1272,6 +1293,30 @@
       "In the Realm of the Senses",
       "https://www.filmlinc.org/films/in-the-realm-of-the-senses/",
       "Walter Reade Theater · Ōshima on 35mm."
+    ],
+    [
+      "JAN 22 · 6:30 PM",
+      "The Small Town + Cocoon",
+      "https://asiasociety.org/new-york/events/small-town-cocoon",
+      "Asia Society, 725 Park Avenue · DCP double bill. No filmmaker appearance confirmed."
+    ],
+    [
+      "JAN 23 · 2 PM",
+      "Distant",
+      "https://asiasociety.org/new-york/events/distant",
+      "Asia Society, 725 Park Avenue · 35mm. No filmmaker appearance confirmed."
+    ],
+    [
+      "JAN 23 · 5:30 PM",
+      "Once Upon a Time in Anatolia",
+      "https://asiasociety.org/new-york/events/once-upon-time-anatolia",
+      "Asia Society, 725 Park Avenue · 35mm. No filmmaker appearance confirmed."
+    ],
+    [
+      "JAN 24 · 2 PM",
+      "Winter Sleep",
+      "https://asiasociety.org/new-york/events/winter-sleep",
+      "Asia Society, 725 Park Avenue · DCP. No filmmaker appearance confirmed."
     ]
   ]
 }
