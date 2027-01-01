@@ -217,17 +217,17 @@
       "region": "France / Japan / Germany / Belgium",
       "director": "Ryūsuke Hamaguchi",
       "type": "Humanist drama",
-      "venue": "Film at Lincoln Center / Film Forum",
-      "when": "Dec 4–10 · multiple daily screenings",
+      "venue": "Film Forum",
+      "when": "Wed Jan 6 · 6 PM",
       "format": "DCP · 196 min · NEON",
-      "event": "Regular run; no new guest announced",
+      "event": "Q&A with Virginie Efira and Tao Okamoto",
       "tags": [
         "SPECIAL FOCUS",
         "CANNES 2026 COMPETITION",
         "BEST ACTRESS"
       ],
-      "text": "The regular run remains useful for anyone who missed NYFF, but you have already seen it and the week offers stronger event upgrades. Keep it as a flexible companion recommendation rather than a scarce slot.",
-      "href": "https://www.filmlinc.org/now-playing/?filters=true&tab=films",
+      "text": "Hamaguchi observes what happens when care becomes a relationship rather than a job. The two leads’ appearance makes this the screening to prioritize if you’ve already seen the film.",
+      "href": "https://filmforum.org/events/event/all-of-a-sudden-january-6",
       "image": "/chrisfilmguide/images/week15/allofsudden.webp"
     },
     "father": {
@@ -843,9 +843,9 @@
       "director": "Hirokazu Kore-eda",
       "type": "Live-action coming-of-age drama",
       "venue": "IFC Center",
-      "when": "Wed Dec 30 · 11:25 AM, 2, 4:30, 7 & 9:30 PM; Thu Dec 31 · 11:25 AM & 2 PM",
-      "format": "Live-action adaptation",
-      "event": "Kore-eda Q&As Jan 8–10; see ticket alerts",
+      "when": "Jan 1–7 · 11:25 AM, 2, 4:30 & 7 PM; 9:30 PM except Tue Jan 5",
+      "format": "DCP · 100 min",
+      "event": "Regular screenings on sale; Jan 8–10 director Q&As sold out",
       "tags": [
         "SPECIAL FOCUS",
         "NYC OPENING"
@@ -861,9 +861,9 @@
       "director": "Hou Hsiao-hsien",
       "type": "Crime drama",
       "venue": "Film at Lincoln Center",
-      "when": "Opens Fri Jan 1 · 1, 3:30, 6 & 8:30 PM",
+      "when": "Fri Jan 1–Wed Jan 6 · 1, 3:30, 6 & 8:30 PM",
       "format": "New 4K restoration",
-      "event": "Janus Films theatrical release",
+      "event": "New theatrical restoration engagement; check listed sessions",
       "tags": [
         "SPECIAL FOCUS",
         "NEW 4K RESTORATION"
@@ -871,212 +871,354 @@
       "text": "Hou makes the idle time between small-time schemes as revealing as the schemes themselves. The restoration is the reason to see these long takes in a theater.",
       "href": "https://www.filmlinc.org/nyff2026/films/goodbye-south-goodbye/",
       "image": "https://cine-images.com/wp-content/uploads/2017/09/goodbye-south-goodbye-120x160ok.jpg"
+    },
+    "fili": {
+      "title": "Filipiñana",
+      "year": "2026",
+      "region": "Philippines / United Kingdom / Singapore",
+      "director": "Rafael Manuel",
+      "type": "Social drama",
+      "venue": "Film Forum",
+      "when": "Mon Jan 4 · 7:50 PM",
+      "format": "Feature screening",
+      "event": "Rafael Manuel Q&A; encore in memory of Jorrybell Agoto; venue lists tickets",
+      "tags": [
+        "SUNDANCE 2026 · WORLD CINEMA DRAMATIC COMPETITION",
+        "DIRECTOR Q&A"
+      ],
+      "text": "A golf course turns privilege and labor into a choreography that the film’s framing makes visible. The filmmaker Q&A is a good occasion to hear how Manuel developed that approach and worked with Agoto.",
+      "href": "https://filmforum.org/events/event/filipinana-january-4",
+      "image": "https://images.sffilm.org/2026/03/FILIPINANA_sffilm_festival_2026_1200x675.jpg"
     }
   },
   "top": [
-    "pos",
-    "mambo",
-    "look"
+    "south",
+    "allofsudden",
+    "fili"
   ],
   "picks": [
-    "pos",
-    "mambo",
-    "look",
-    "coward"
+    "south",
+    "allofsudden",
+    "fili",
+    "look"
   ],
   "sections": [
     [
       "special",
       "01 / 🎯 SPECIAL FOCUS",
-      "Lee, Hou, and Kore-eda",
+      "Hou, Hamaguchi, and Kore-eda",
       [
-        "pos",
-        "mambo",
+        "south",
+        "allofsudden",
         "look"
       ]
     ],
     [
       "asian",
       "02 / 🌏 ASIAN CINEMA",
-      "Taiwan, Korea, and Japan",
+      "East and Southeast Asia",
       [
-        "mambo",
-        "look"
+        "fili"
+      ]
+    ],
+    [
+      "festival",
+      "04 / 🏆 FESTIVAL",
+      "Recent festival selections",
+      [
+        "fili"
       ]
     ],
     [
       "classics",
       "03 / 🎞 ALL-TIME CLASSICS",
-      "Taipei after dark",
+      "Restoration spotlight",
       [
-        "mambo"
+        "south"
       ]
     ],
     [
       "new",
       "05 / 🆕 NEW HITS",
-      "Holiday openings",
+      "Current release",
       [
-        "coward",
         "look"
       ]
     ],
     [
       "worth",
       "06 / ⭐ WORTH SEEING",
-      "Drama and performance",
+      "Guest screening",
       [
-        "coward"
+        "allofsudden"
       ]
     ],
     [
       "noteworthy",
       "07 / 🎥 OTHER NOTEWORTHY SCREENINGS",
-      "A rare print engagement",
+      "Encore with filmmaker",
       [
-        "pos"
+        "fili"
       ]
     ]
   ],
   "schedule": [
     [
       {
-        "venue": "Metrograph",
-        "title": "Carol — 35mm",
+        "venue": "Film Forum",
+        "title": "Un flic",
         "times": [
-          "2:45 PM"
+          "12:20 PM",
+          "2:30 PM",
+          "4:40 PM",
+          "6:50 PM",
+          "9 PM"
         ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999000056"
+        "href": "https://filmforum.org/film/un-flic"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "To Hold a Mountain",
+        "times": [
+          "1:15 PM",
+          "5:40 PM"
+        ],
+        "href": "https://filmforum.org/film/to-hold-a-mountain"
       },
       {
         "venue": "Metrograph",
         "title": "Eyes Wide Shut — 35mm",
         "times": [
-          "9:50 PM"
+          "10:10 PM"
         ],
         "href": "https://metrograph.com/film/?vista_film_id=9999000045"
       },
       {
         "venue": "Film Forum",
-        "title": "Trouble in Paradise — 35mm",
+        "title": "Raise the Red Lantern — 4K restoration",
         "times": [
-          "7:30 PM"
-        ],
-        "href": "https://filmforum.org/film/trouble-in-paradise"
-      }
-    ],
-    [
-      {
-        "venue": "Metrograph",
-        "title": "Ikiru",
-        "times": [
-          "4:20 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999000381"
-      },
-      {
-        "venue": "Film Forum",
-        "title": "Trouble in Paradise — 35mm",
-        "times": [
-          "7:30 PM"
-        ],
-        "href": "https://filmforum.org/film/trouble-in-paradise"
-      }
-    ],
-    [
-      {
-        "venue": "Film Forum",
-        "title": "Trouble in Paradise — 35mm",
-        "times": [
+          "12:30 PM",
+          "3:10 PM",
           "7:50 PM"
         ],
-        "href": "https://filmforum.org/film/trouble-in-paradise"
+        "href": "https://filmforum.org/film/raise-the-red-lantern"
       }
     ],
     [
       {
-        "venue": "Metrograph",
-        "title": "Metropolitan",
+        "venue": "Film Forum",
+        "title": "Un flic",
         "times": [
-          "9:45 PM"
+          "12:20 PM",
+          "2:30 PM",
+          "4:40 PM",
+          "6:50 PM",
+          "9 PM"
         ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999004611"
+        "href": "https://filmforum.org/film/un-flic"
       },
       {
         "venue": "Film Forum",
-        "title": "Trouble in Paradise — 35mm",
+        "title": "To Hold a Mountain",
         "times": [
-          "8:20 PM"
+          "1:15 PM",
+          "5:40 PM"
         ],
-        "href": "https://filmforum.org/film/trouble-in-paradise"
+        "href": "https://filmforum.org/film/to-hold-a-mountain"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Raise the Red Lantern — 4K restoration",
+        "times": [
+          "12:30 PM",
+          "3:10 PM",
+          "7:50 PM"
+        ],
+        "href": "https://filmforum.org/film/raise-the-red-lantern"
       }
     ],
     [
       {
-        "venue": "Metrograph",
-        "title": "Ikiru",
-        "times": [
-          "6:50 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999000381"
-      },
-      {
         "venue": "Film Forum",
-        "title": "Trouble in Paradise — 35mm",
+        "title": "Un flic",
         "times": [
+          "1 PM",
+          "3:10 PM",
+          "5:20 PM",
           "7:30 PM"
         ],
-        "href": "https://filmforum.org/film/trouble-in-paradise"
-      }
-    ],
-    [
+        "href": "https://filmforum.org/film/un-flic"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "To Hold a Mountain",
+        "times": [
+          "1:15 PM",
+          "5:40 PM"
+        ],
+        "href": "https://filmforum.org/film/to-hold-a-mountain"
+      },
       {
         "venue": "Metrograph",
         "title": "Eyes Wide Shut — 35mm",
         "times": [
-          "3:40 PM"
+          "6:35 PM"
         ],
         "href": "https://metrograph.com/film/?vista_film_id=9999000045"
       },
       {
-        "venue": "Metrograph",
-        "title": "Metropolitan",
-        "times": [
-          "7 PM"
-        ],
-        "href": "https://metrograph.com/film/?vista_film_id=9999004611"
-      },
-      {
         "venue": "Film Forum",
-        "title": "Trouble in Paradise — 35mm",
+        "title": "Raise the Red Lantern — 4K restoration",
         "times": [
-          "7:30 PM"
+          "12:30 PM",
+          "3:10 PM",
+          "7:50 PM"
         ],
-        "href": "https://filmforum.org/film/trouble-in-paradise"
+        "href": "https://filmforum.org/film/raise-the-red-lantern"
       }
     ],
     [
       {
         "venue": "Film Forum",
-        "title": "Trouble in Paradise — 35mm",
+        "title": "Un flic",
         "times": [
-          "8:30 PM"
+          "1 PM",
+          "3:10 PM",
+          "7:40 PM"
         ],
-        "href": "https://filmforum.org/film/trouble-in-paradise"
+        "href": "https://filmforum.org/film/un-flic"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "To Hold a Mountain",
+        "times": [
+          "1:15 PM",
+          "5:40 PM"
+        ],
+        "href": "https://filmforum.org/film/to-hold-a-mountain"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Raise the Red Lantern — 4K restoration",
+        "times": [
+          "12:30 PM",
+          "3:10 PM",
+          "7:50 PM"
+        ],
+        "href": "https://filmforum.org/film/raise-the-red-lantern"
+      }
+    ],
+    [
+      {
+        "venue": "Film Forum",
+        "title": "Un flic",
+        "times": [
+          "12:20 PM",
+          "2:30 PM",
+          "4:40 PM",
+          "6:50 PM",
+          "9 PM"
+        ],
+        "href": "https://filmforum.org/film/un-flic"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "To Hold a Mountain",
+        "times": [
+          "1:15 PM",
+          "5:40 PM"
+        ],
+        "href": "https://filmforum.org/film/to-hold-a-mountain"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Raise the Red Lantern — 4K restoration",
+        "times": [
+          "12:30 PM",
+          "3:10 PM",
+          "7:50 PM"
+        ],
+        "href": "https://filmforum.org/film/raise-the-red-lantern"
+      }
+    ],
+    [
+      {
+        "venue": "Film Forum",
+        "title": "Un flic",
+        "times": [
+          "12:20 PM",
+          "2:30 PM",
+          "4:40 PM",
+          "6:50 PM",
+          "9 PM"
+        ],
+        "href": "https://filmforum.org/film/un-flic"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "To Hold a Mountain",
+        "times": [
+          "1:15 PM",
+          "5:40 PM"
+        ],
+        "href": "https://filmforum.org/film/to-hold-a-mountain"
+      },
+      {
+        "venue": "Metrograph",
+        "title": "Eyes Wide Shut — 35mm",
+        "times": [
+          "9 PM"
+        ],
+        "href": "https://metrograph.com/film/?vista_film_id=9999000045"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Raise the Red Lantern — 4K restoration",
+        "times": [
+          "12:30 PM",
+          "3:10 PM",
+          "7:50 PM"
+        ],
+        "href": "https://filmforum.org/film/raise-the-red-lantern"
+      }
+    ],
+    [
+      {
+        "venue": "Film Forum",
+        "title": "Un flic",
+        "times": [
+          "12:20 PM",
+          "2:30 PM",
+          "4:40 PM",
+          "6:50 PM",
+          "9 PM"
+        ],
+        "href": "https://filmforum.org/film/un-flic"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "To Hold a Mountain",
+        "times": [
+          "1:15 PM",
+          "5:40 PM"
+        ],
+        "href": "https://filmforum.org/film/to-hold-a-mountain"
+      },
+      {
+        "venue": "Film Forum",
+        "title": "Raise the Red Lantern — 4K restoration",
+        "times": [
+          "12:30 PM",
+          "3:10 PM",
+          "7:50 PM"
+        ],
+        "href": "https://filmforum.org/film/raise-the-red-lantern"
       }
     ]
   ],
-  "soon": [
-    "south"
-  ],
+  "soon": [],
   "releases": [],
   "events": [
-    [
-      "DEC 31 · 8:30 PM",
-      "Trouble in Paradise — New Year’s Eve",
-      "https://filmforum.org/film/trouble-in-paradise",
-      "Film Forum · 35mm; last show includes complimentary bubbly."
-    ],
     [
       "JAN 4 · 7:50 PM",
       "Filipiñana — Rafael Manuel Q&A",
@@ -1105,7 +1247,7 @@
       "JAN 9 · 4:30 PM",
       "Look Back — Hirokazu Kore-eda Q&A",
       "https://www.ifccenter.com/films/look-back/",
-      "IFC Center · buy link listed."
+      "IFC Center · sold out."
     ],
     [
       "JAN 9 · 7 PM",
@@ -1117,7 +1259,19 @@
       "JAN 10 · 6:30 PM",
       "Look Back — Hirokazu Kore-eda Q&A",
       "https://www.ifccenter.com/films/look-back/",
-      "IFC Center · buy link listed."
+      "IFC Center · sold out."
+    ],
+    [
+      "JAN 8–14",
+      "One Plus One: Double Bills by Luca Guadagnino",
+      "https://www.filmlinc.org/series/one-one-double-bills-by-luca-guadagnino/",
+      "Film at Lincoln Center · Guadagnino in person at select sessions; see program for dates and tickets."
+    ],
+    [
+      "JAN 12 · 8:45 PM",
+      "In the Realm of the Senses",
+      "https://www.filmlinc.org/films/in-the-realm-of-the-senses/",
+      "Walter Reade Theater · Ōshima on 35mm."
     ]
   ]
 }
